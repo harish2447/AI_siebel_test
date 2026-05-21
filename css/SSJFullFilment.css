@@ -1,0 +1,730 @@
+/*General*/
+.ssj-display-none{
+     display: none !important;
+ }
+  .ssj-info-color {
+     color: #5277b8;
+ }
+ 
+ .grid-4060{
+	display: grid;
+    grid-template-columns: 1fr 60% 1fr;
+}
+
+.grid-5050{
+	display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.grid-3070{
+	display: grid;
+    grid-template-columns: 30% 70%;
+}
+.grid-595{
+	display: grid;
+	grid-template-columns: 5% 95%;
+}
+.border-none{
+	border: none !important;
+}
+.capt-txt{
+	font-size: smaller;
+    color: grey;
+}
+
+/*for header applet*/
+.VFSessionChild {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+}
+ 
+.VFSessionParent {
+    border: 1px solid #dcdcdc;
+    border-radius: 0.30rem;
+    padding: 10px 10px 20px 10px;
+}
+ 
+.VFSessionChild::after {
+    content: "";
+    position: absolute;
+    top: 150%;
+    transform: translateY(-50%);
+    height: 1px;
+    width: 100%;
+    background-color: #dcdcdc;
+}
+ 
+/*for Progress Bar*/
+.progressbarssj {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    counter-set: step; /*this will create a counter inside the progress bar and stor it in step like variable*/
+    margin-right: 20px;
+    margin-left: 20px;
+    align-content: center;
+    isolation: isolate; /*this is to isolate content to make the z-index work*/
+}
+
+.progressbarssj::before, .ssjprogressline {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 1px;
+    width: 100%;
+    background-color: #dcdcdc;
+    z-index: -1; /*will remove the strikethrough inside*/
+}
+.ssjprogressline{
+    background-color: #5277b8;
+    width: 0%;
+}
+ 
+.progressbar-step {
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 50%;
+    /*this will align the step content in the center*/
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+ 
+.progressbar-step::before {
+    counter-increment: step; /*this will increment step counter by 1*/
+    content: counter(step); /*this will the value of step inside the progress bar*/
+}
+ 
+.progressbar-step::after {
+    content: attr(data-title);
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    font-size: 0.80rem;
+    color: black;
+    width: max-content;
+}
+ 
+.active-step {
+    background-color: #5277b8;
+    color: white;
+}
+
+#SsjProgBar .siebui-applet {
+	background: var(--body-bgcolor) !important;
+	box-shadow: var(--body-bgcolor) 0 0 0 0 !important;
+}
+
+/* customer details applet */
+
+.formItem_body {
+    display: inline-flex;
+    flex-direction: column;
+    gap: medium;
+    background-color: white;
+    width: 100%;
+    height: 100%;
+}
+
+.formItem_body h3 {
+    white-space: nowrap;
+    width: 100%;
+    height: 32px;
+    font-size: 24px;
+    line-height: 32px;
+    vertical-align: middle;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: regular;
+    letter-spacing: 0%;
+    color: #002244;
+}
+
+.formItem_body h4 {
+    font-size: 20px;
+    line-height: 28px;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: regular;
+    letter-spacing: 0%;
+    color: #002244;
+    margin: 0 0 10px 0;
+}
+
+.form-container {
+    display: grid;
+    flex-direction: column;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.customer-details .form-group {
+    display: grid;
+    flex-direction: row;
+    grid-template-rows: repeat(1, 1fr);
+     width: 95%; 
+}
+
+.customer-details .form-group label {
+    font-size: 14px;
+    font-weight: 400;
+    padding-bottom: 4px;
+    gap: 2px;
+    height: 28px;
+    color: #002244;
+	margin-top: 15px;
+}
+
+.customer-details-input-field,
+.customer-details-select select {
+    appearance: none;
+    -webkit-apperance: none;
+    -moz-appearnce: none;
+    width: 95%;
+    height: 36px;
+    padding: 4px 8px;
+    gap: 4px;
+    font-size: 14px;
+    border: 1px solid #A3A3AD;
+    border-radius: 2px;
+    background-color: white;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    color: #A3A3AD;
+}
+
+/* States */
+.customer-details-select select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.customer-details-select select:hover {
+    border-color: #999;
+}
+
+.customer-details-select select:disabled {
+    background-color: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.customer-details-input-field:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 1px #007bff;
+    outline: none;
+}
+
+.customer-details-input-field:hover:not(:disabled) {
+    border-color: #999;
+}
+
+.customer-details-input-field:disabled {
+    background-color: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+/* Error */
+.customer-details .status-error .customer-details-input-field {
+    border-color: #e53935;
+}
+/*
+.customer-details .status-error .caption-icon::before {
+    content: "#";
+}
+
+.customer-details .status-error .caption-text {
+    color: #e53935;
+}*/
+
+/* success */
+.customer-details .status-success .customer-details-input-field {
+    border-color: #43a047;
+}
+/*
+.customer-details .status-success .caption-icon::before {
+    content: "&";
+}
+
+.customer-details .status-success .caption-text {
+    color: #43a047;
+}
+*/
+/* warning */
+.customer-details .status-warning .customer-details-input-field {
+    border-color: #fbc02d;
+}
+/*
+.customer-details .status-warning .caption-icon::before {
+    content: "#";
+}
+
+.customer-details .status-warning .caption-text {
+    color: #fbc02d;
+}*/
+
+/* caption section */
+/*.input-caption {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+.caption-icon {
+    font-size: 14px;
+}*/
+
+.required-asterisk {
+    color: red;
+    margin-right: 2px;
+}
+/* select container */
+.customer-details-select,
+.customer-details-input {
+    position: relative;
+    width: 100%;
+}
+
+.customer-details .tooltip-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.customer-details .tooltip-icon {
+    font-size: 16px;
+    color: #555;
+    /*cursor: pointer;*/
+}
+
+.customer-details .tooltip-box {
+    visibility: hidden;
+    opacity: 0;
+    width: max-content;
+    max-width: 240px;
+    background-color: #333;
+    color: #fff;
+    text-align: left;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.4;
+    position: absolute;
+    z-index: 10;
+    top: 120%;
+    left: 50%;
+    transform: translateY(-50%);
+    transition: opacity 0.2s ease;
+    white-space: normal;
+}
+
+.customer-details .tooltip-wrapper:hover .tooltip-box {
+    visibility: visible;
+    opacity: 1;
+}
+
+.customer-details .pre-tab-icon {
+    position: absolute;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    pointer-events: none;
+    height: 16px;
+    font-size: 16px;
+    line-height: 1;
+}
+
+input[type="checkbox"]{
+    height: 14px !important;
+    width: 18px !important;
+    margin-right: 5px;
+}
+#round-checkbox {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50%;
+    appearance: none;
+    background-color: #4caf50;
+    cursor: pointer;
+}
+#round-checkbox:checked::after {
+    content: "\2713";
+    display: block;
+    text-align: center;
+    color: white;
+    font-size: 10px;
+}
+
+::placeholder {
+  color: var(--placeholde-color) !important;
+}
+::-ms-input-placeholder { /* Edge 12-18 */
+  color: var(--placeholde-color) !important;
+}
+
+/*for Customer Account*/
+ .cust-accnt-det {
+     font-family: sans-serif;
+     font-size: small;
+ }
+ .ssj-grid-cust {
+     display: grid;
+     grid-template-columns: 30% 30% 30% 10%;
+     gap: 5px;
+ }
+
+ .ssj-grid-child {
+     display: grid;
+     grid-template-columns: 70% 1fr 1fr;
+	 column-gap: 10px;
+ }
+ #abnstat{
+     accent-color: red;
+ }
+ .ssjbtn2, .ssj-dealcode{
+     display: block;
+     text-decoration: none;
+     background-color: #5277b8;
+     text-align: center;
+     border: 1px solid #808080ff;
+     border-radius: 0.25rem;
+     cursor: pointer;
+    color: white;
+    width: 125px;
+}
+.ssj-val, .ssj-defocc, .ssj-defstat, .ssj-edcart, .ssj-simonly, .ssjccbtn, .ssj-dealcode {
+    padding: 0.5rem !important;
+}
+.ssj-val, .ssj-defocc, .ssj-defstat, .ssj-edcart, .ssj-simonly, #dur-addr-mth, #dur-emp-mth {
+	margin-top: 8px;
+}
+
+.ssj-defocc, .ssj-defstat, .ssj-edcart, .ssj-simonly, .ssj-editcart {
+	background: none;
+    color: black;
+}
+.ssj-edcart, .ssj-simonly {
+	width: max-content;
+}
+#contRole{
+	margin-top: 15px;
+}
+
+/* address info */
+.valid-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#valid-checkbox-label-mtop{
+    margin-top: 45px;
+}
+ 
+.body2{
+    font-family: arial;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 14px;
+    line-height: 16px;
+    margin: 0;
+}
+ 
+.body1{
+    font-family: arial;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 16px;
+    line-height: 20px;
+    color: #002244;
+}
+.customer-details .btn-tertiary {
+    font-family: arial;
+    font-size: 12px;
+    color: #666577;
+    background-color: transparent;
+    border: 1px solid #666577;
+    border-radius: 4px;
+    max-width: 150px;
+    padding: 4px 8px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+/* validations */
+.hidden{
+    display: none;
+}
+.caption {
+    font-size: 12px;
+    line-height: 16px;
+    display: block;
+    gap: 6px
+}
+.error-caption {
+    color: #D32F2F;
+}
+.success-caption {
+    color: #388E3C;
+}
+.unified-phone-input {
+    display: flex;
+    border: 1px solid #A3A3AD;
+    border-radius: 2px;
+    overflow: hidden;
+    height: 36px;
+    width: 95%;
+}
+.unified-phone-input select {
+    border: none;
+    border-right: 1px solid #ccc;
+    outline: none;
+    background: white;
+    padding: 0 10px;
+    font-size: 14px;
+    width: 80px;
+    appearance: none;
+    cursor: pointer;
+}
+.unified-phone-input input {
+    border: none;
+    font-size: 14px;
+}
+.phone-input {
+    width:80% !important;
+}
+.phone-input-group select{
+    width:15% !important;
+}
+
+/*cust addr*/
+#cur-addr{
+    width: 100%;
+    height: 100%;
+}
+#num-mth{
+    margin-top: 7px;
+}
+
+/*item in cart*/
+#cart-btn{
+	gap: 20px;
+    justify-self: end;
+}
+.ssj-cart-det table {
+	border-collapse: collapse;
+	border: 2px solid rgb(140 140 140);
+	letter-spacing: 1px;
+	width: 100%;
+}
+
+.ssj-cart-det th, .ssj-cart-det td{
+	border: 1px solid rgb(160 160 160);
+	padding: 8px 10px!important;;
+}
+
+.ssj-cart-det thead {
+	background-color: #f4f4f4;
+}
+/*Credit Check*/
+.ssjccbtn{
+	width: fit-content;
+}
+
+.ssjccbtn-loc{
+	display: flex;
+    align-items: center;
+    column-gap: 15px;
+}
+
+/*Coverage Check*/
+#tb-svc-list, .prep-payplan, .prep-datashare {
+	border-collapse: collapse;
+	border: 2px solid rgb(140 140 140);
+	letter-spacing: 1px;
+	width: 100% !important; 
+}
+
+#tb-svc-list th,
+#tb-svc-list td, .prep-payplan td, .prep-payplan th, .prep-datashare td, .prep-datashare th {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+}
+#tb-svc-list thead, .prep-payplan thead, .prep-datashare thead {
+	background-color: rgb(140 140 140);
+}
+
+#tb-svc-list td:last-of-type {
+  text-align: center;
+}
+
+#svc-quali th {
+    text-align: left;
+}
+#svc-quali {
+    table-layout: fixed;
+    width: 100%;
+}
+#svc-quali th:nth-child(1) {
+    width: 200px;
+}
+.ssjcovbtn{
+	width: fit-content;
+	padding: 5px;
+}
+.cust-enhancechk{
+	display: flex;
+    gap: 15px;
+    align-items: baseline;
+}
+#ll-number, #prepay-amt{
+	width: 50%;
+}
+.ssj-addtlcon,.ssj-prepavail{
+	color: black;
+    background-color: aliceblue;
+	pointer-events: none;
+}
+.ssj-prepavail{
+	width: 99%;
+	text-align: left;
+}
+/*For Navigation Applet*/
+ .ssj-btn-groups, .ssj-btn-group1, .ssj-btn-group2 {
+     display: flex;
+ }
+
+ .ssj-btn-group2 {
+     margin-left: auto;
+ }
+
+ .ssj-pause {
+     margin-left: 10px;
+ }
+
+ .ssj-back {
+     margin-right: 10px;
+ }
+
+ .ssjbtn {
+     padding: 0.75rem;
+     display: block;
+     text-decoration: none;
+     background-color: white;
+     text-align: center;
+     border: 1px solid #808080ff;
+     border-radius: 0.25rem;
+     cursor: pointer;
+     width: 125px;
+ }
+
+ .ssjbtn:hover, .ssjccbtn:hover {
+     background: red;
+     color: white;
+ }
+
+/* capture identification details - added by Harika */
+
+ .customer-details-table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 0.5px solid #A3A3AD;
+}
+ .customer-details-table th, .customer-details-table td {
+    border: 0.5px solid #A3A3AD;
+    padding: 8px;
+    font-family: Arial;
+    font-size: small;
+    font-weight: 400;
+    line-height: 16px;
+    margin-bottom: 6px;
+    letter-spacing: 0;
+    vertical-align: middle;
+    white-space: nowrap;
+ }
+ .customer-details-table td.expand-cell {
+    width: 100%;
+    white-space: normal;
+ }
+ .customer-details-table th{
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+ .customer-details-table td{
+    background-color: #ffffff;
+ }
+ 
+/*for New*/
+.vha-cust-ro-row, .vha-cust-edit-row {
+	width: 100%;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+.vha-cust-ro-field{
+	width: 100%;
+	display: grid;
+	grid-template-columns: 20% 80%;
+	column-gap: 10%;
+}
+
+.vha-cust-ro-field input, .VFSessionInput input, #SsjCustName input,.vha-cust-accnt-edit-view .vha-cust-edit-row span input{
+	background-color: white !important;
+	border : none !important;
+	color: black !important;
+	opacity: revert !important;
+}
+#SsjCustName input{
+	background-color:#f4f4f4 !important;
+}
+
+.vha-cust-ro-field span span,.vha-cust-acct-cont span{
+	font-size: 15px !important;
+	font-weight: 900;
+	color: black !important;
+}
+
+.vha-cust-edit-row{
+	margin-bottom: 20px;
+}
+.vha-cust-edit-field div input{
+	width: 95% !important;
+	margin-top: 10px;
+	font-size: 15px !important;
+	color: black !important;
+	opacity: revert !important;
+}
+.vha-cust-prof-hdr, .ssj-cust-prof-btn, .vha-cust-accnt-hdr{
+	display: flex;
+    gap: 0.5%;
+	align-items: end;
+}
+.ssj-cust-prof-btn{
+	justify-content: flex-end;
+}
+
+.vha-cust-edit-row input[aria-label="Consumer"],.vha-cust-edit-row input[aria-label="Business"]{
+	width: max-content !important;
+	margin-top: auto !important;
+	margin-right: 0.5%;
+}
+
+.vha-cust-seg-field{
+	display: flex;
+    gap: 0.5%;
+}
+
+.vha-cust-edit-field span{
+	font-size: 15px !important;
+	color: black !important;
+}
+.vha-cust-btn-fld{
+	display: inline-flex;
+    gap: 1%;
+    align-items: baseline;
+    width: 95%;
+}

@@ -1,0 +1,111 @@
+﻿.recommendations{
+    .ui-pg-table [id*='first_pager'], .ui-pg-table [id*='last_pager']{
+        display: none;
+    }
+    .ui-jqgrid .ui-pager-control > .ui-pg-table > tbody > tr > td[id*='center']{
+        width: 200px !important;
+    }
+    .ui-jqgrid .ui-pager-control > .ui-pg-table > tbody > tr > td[id*='right']{
+       display: none;
+            }
+    .ui-icon-seek-prev::before {
+                
+        content: url("../../images/custom/menu-icons/arrow_downMenu.svg");
+         rotate: 90deg
+     }
+     .ui-icon-seek-next::before {
+        content: url("../../images/custom/menu-icons/arrow_upMenu.svg");
+        rotate: 90deg
+    }
+    .dummyFeedback{
+        position: absolute;
+        margin-left: -213px;
+        margin-top: 7px;
+    }
+    .ui-jqgrid tr.ui-row-ltr td{
+        white-space: normal;
+    }
+    .ui-jqgrid tr.ui-row-ltr td[id*='Outcome']{
+        opacity: 0;
+    }
+    .btnGrp{
+    input{
+    opacity: 0;
+    z-index: 1000;
+    position: absolute;
+      height: 24px;
+    }
+    input:checked+label{
+        background: #a3a3ad4d;
+        /* color: white; */
+    }    
+    input[value="Relevant"]{
+        width: 62px;
+    }
+    
+    input[value="Not relevant"]{
+        width: 76px;
+    }
+    label{
+    border: 0.5px #666577 solid !important;
+    border-radius: 12px;
+    padding: 4px 8px 4px 8px;
+    margin-right: 12px;
+    font-size: var(--btn-font-style-small);
+    }
+    }
+	.sNoRecordText{
+        margin-left: 10px;
+    }
+    }
+	 .vha-ign-recm-C1-row2 .siebui-applet .AppletButtons .siebui-applet-title{
+        margin-left: 0px !important;
+    }
+	.vha-ign-recm-C1-row2 .siebui-btn-grp-applet .siebui-row-counter{
+     display: none;
+}
+.vha-ign-recm-C1-row2{
+    
+    .siebui-applet .siebui-collapsible .siebui-btn-icon-expanded::before, 
+    .siebui-applet .siebui-collapsible .siebui-btn-icon-collapsed::before {  
+        content: url("../../images/custom/vha-ign-expaneded_24_24.svg") !important;
+        
+    }
+    .siebui-applet .siebui-collapsible .siebui-btn-icon-collapsed::before {  
+        transform: rotate(180deg)
+        
+    }
+    
+}
+table[summary='Suggestions and Insights'] tbody tr td:nth-child(2){
+    width: 420px !important;
+    background-color:#fff !important;
+}
+table[summary='Suggestions and Insights'] tbody tr td:nth-child(3){
+    /* min-width: 560px !important; */
+    width: 652px !important;
+    background-color:#fff !important;
+}
+table[summary='Suggestions and Insights'] tbody tr td:nth-child(4){
+    width: 0px !important;
+    background-color:#fff !important;
+}
+ .dummyFeedback{
+        position: relative !important;
+        margin-left: 8px !important;
+        margin-top: 8px !important;
+        /* display: flex; */
+        width: max-content;
+ }
+div.vha-ign-recm-C1-row2 table:nth-child(1) thead tr th:nth-child(2){
+     width: 361px !important;
+ }
+div.vha-ign-recm-C1-row2 table:nth-child(1) thead tr th:nth-child(3){
+     width: 560px !important;
+ }
+ div.vha-ign-recm-C1-row2 table:nth-child(1) thead tr th:nth-child(4){
+     width: 241px !important;
+ }
+ table[summary='Suggestions and Insights'] tbody tr{
+    border:1px solid #F0F0F0;
+}

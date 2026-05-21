@@ -1,0 +1,1636 @@
+/*Dashboard Styles start*/
+
+#3stepupgrade [aria-label="Asset:3 Step Upgrade"]{
+    border-radius:0px;
+    margin-top: 10px !important;
+    width:150px;
+}
+
+@font-face {
+    font-family: VodafoneRegular;
+    src: url('CustomFonts/vodafoneptyrg-webfont.eot'), url('CustomFonts/vodafoneptyrg-webfont.otf'), url('CustomFonts/vodafoneptyrg-webfont.svg') format('svg'), url('CustomFonts/vodafoneptyrg-webfont.ttf') format('truetype'), url('CustomFonts/vodafoneptyrg-webfont.woff') format('woff');
+}
+
+.siebel-MainContainer {
+    min-height: 100px;
+    min-width: 100px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 10px;
+    background: #F4F4F4;
+    color: #4A4D4E !important;
+}
+
+.vhadashboardsearch,
+.vhaActdashboardsearch {
+    width: 100%;
+    margin-top: 8px !important;
+    margin-bottom: -30px !important;
+    border-radius: 6px !important;
+    opacity: 1 !important;
+}
+
+
+/*.vhaActdashboardsearch
+{
+width: 240px;
+margin-top:8px !important;
+margin-bottom:-30px !important;
+border-radius: 6px !important;
+opacity: 1 !important;
+
+}*/
+
+.VHAshortdesc,
+#VHA_AD_DOMValue {
+    font-weight: bold !important;
+}
+
+#VHANBAOffersTable tr.jqgrow td {
+    padding: 10px 12px 10px !important;
+}
+
+#SRPager_left,
+#SRPager_right,
+#first_SRPager,
+#last_SRPager,
+#OrderPager_left,
+#OrderPager_right,
+#first_OrderPager,
+#last_OrderPager,
+#ActivitiesPager_left,
+#ActivitiesPager_right,
+#first_ActivitiesPager,
+#last_ActivitiesPager,
+#OtherSerPager_left,
+#OtherSerPager_right,
+#first_OtherSerPager,
+#last_OtherSerPager,
+#HatCatPager_left,
+#HatCatPager_right,
+#last_HatCatPager,
+#first_HatCatPager,
+#DiscountsPager_left,
+#DiscountsPager_right,
+#last_DiscountsPager,
+#first_DiscountsPager,
+#BundleSavePager_left,
+#BundleSavePager_right,
+#first_BundleSavePager,
+#last_BundleSavePager,
+#first_NetworkPager,
+#last_NetworkPager,
+#NetworkPager_right,
+#NetworkPager_left,
+#first_NBAOfferPager,
+#last_NBAOfferPager,
+#NBAOfferPager_right,
+#NBAOfferPager_left {
+    display: none;
+}
+
+
+/*[Id*="_left"]
+{
+	display:none;
+}*/
+
+
+/*[Id$="_left"]:not(Id^="pager"),[Id$="_right"]:not(Id^="pager"),[Id^="first_"]:not(Id^="first_pager"),[Id^="last_"]:not(Id^="last_pager") {
+    display:none;
+}*/
+
+.vhadashboardsearch::placeholder,
+.vhaActdashboardsearch::placeholder {
+    text-align: left;
+    /*font-family:calibri;*/
+    font-family: VodafoneRegular;
+}
+
+#VHAAssetDashBoard .ui-pg-button {
+    color: #D9000D !important;
+    opacity: 1;
+}
+
+#VHAAssetDashBoard .ui-widget-content {
+    /* font-family: calibri !important; */
+    font-family: VodafoneRegular !important;
+    font-size: 16px !important;
+}
+
+#VHAAssetDashBoard .ui-pg-table td {
+    /* font-family:calibri !important; */
+    font-family: VodafoneRegular !important;
+    font-size: 14px;
+}
+
+.siebel-InnerContainer {
+    min-height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.siebel-InnerContainer.Left {
+    flex-grow: 3;
+}
+
+.siebel-InnerContainer.Right {
+    flex-grow: 1;
+}
+
+.siebel-LineCards {
+    width: 100%;
+    min-height: 40px;
+    margin: 3px 2px;
+}
+
+.LineOneCards {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-content: stretch;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.siebel-SmallCards {
+    min-width: 200px;
+    min-height: 150px;
+    box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+    border: 1px solid #ccc;
+    margin: 3px 5px;
+    flex-grow: 1;
+    background: #FFF;
+    padding: 0px 10px;
+}
+
+.siebel-SmallCards-Side {
+    min-width: 200px;
+    /*min-height: 170px;*/
+    box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+    border: 1px solid #ccc;
+    margin: 3px 5px 10px 5px;
+    flex-grow: 1;
+    background: #FFF;
+}
+
+.siebel-LargeCards {
+    /*min-height: 100px;*/
+    box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+    border: 1px solid #ccc;
+    margin: 3px 5px;
+    background: #FFF;
+}
+
+.siebel-MediumCards {
+    /*min-height: 100px;*/
+    /*height: 25%;*/
+    box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+    border: 1px solid #ccc;
+    margin: 3px 5px;
+    flex-grow: 1;
+    background: #FFF;
+    /*padding-bottom:20px;*/
+}
+
+.LineThreeCards,
+.LineFourCards {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-content: stretch;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.VHADashboardValues {
+    font-size: 20px;
+    text-align: center;
+    /*font-family: VodafonePTY Rg;*/
+    font-family: VodafoneRegular !important;
+    /* font-family: Calibri; */
+    font-weight: bold;
+    opacity: 1;
+    letter-spacing: 0;
+}
+
+.VHADashboardLabels {
+    font-size: 16px;
+    text-align: center;
+    /*font-family: VodafonePTY Rg;*/
+    /* font-family: Calibri; */
+    font-family: VodafoneRegular !important;
+    font-weight: bold;
+    opacity: 1;
+    letter-spacing: 0;
+}
+
+.VHADashRedFontColor {
+    color: #D9000D;
+}
+
+.VHADashGreyColor {
+    color: #4A4D4E;
+    opacity: 1;
+}
+
+.VHADashGreencolor {
+    padding: inherit;
+    color: green !important;
+}
+
+.VHAUpgEligible {
+    font: bold !important;
+}
+
+.upgrade_eligible {
+    /*background: transparent url("../../images/custom/VHA_Upgrade_Eligible.svg") 0% 0% no-repeat padding-box;*/
+    background: transparent url("../../images/custom/VHACreditApproved.png") 0% 0% no-repeat padding-box;
+    height: 37px;
+    width: 40px;
+    margin-top: 3px;
+}
+
+
+/*.upgrade_ineligible
+{
+    background: transparent url("../../images/custom/eligible_icon.svg") 0% 0% no-repeat padding-box;
+    height:37px;
+    width:40px;
+}*/
+
+
+/*.VHADashboardField{
+		text-align: center;
+	}
+.VHADashboardField > input{
+	height: 20px;
+    width: 175px;
+    border: none !important;
+    background: none !important;
+    color: red !important;
+    font-size: 22px;
+    text-align: center !important;
+	}*/
+
+
+/*Dashboard styles end*/
+
+
+/*Kathambari - created for PostpayDashboard*/
+
+#AssetStatus {
+    text-align: left;
+    float: left;
+}
+
+
+/*#VHAAssetHeader{
+	margin-top:10px;
+}*/
+
+.VHADashboardFloatLeft {
+    float: left;
+}
+
+.VHAVline {
+    width: 0px;
+    height: 17px;
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-top: 1px;
+    border-left: 1px solid #333;
+}
+
+.VHAVsmallline {
+    width: 0px;
+    height: 16px;
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-top: 2px;
+    border-left: 1px solid #333;
+}
+
+#VHAAssetHEaderBottom,
+#VHANBNAssetHEaderBottom {
+    padding-top: 7px;
+    /*background: #4A4D4E0F 0% 0% no-repeat padding-box;*/
+    font: 14px VodafoneRegular;
+    color: #D0D0D0 !important;
+}
+
+.VHADashboardHeadings {
+    font-size: 20px;
+    /*font-weight: bold;*/
+    text-align: left;
+    /*font-family: VodafonePTY Rg;*/
+    /* font-family: Calibri; */
+    font-family: VodafoneRegular !important;
+    color: #D9000D;
+    opacity: 1;
+    letter-spacing: 0;
+    float: left;
+    padding-left: 4px;
+}
+
+.VHADashboardGridHeadings {
+    font-size: 20px;
+    /*font-weight: bold;*/
+    text-align: left;
+    /*font-family: VodafonePTY Rg;*/
+    /* font-family: Calibri; */
+    font-family: VodafoneRegular !important;
+    color: #D9000D;
+    opacity: 1;
+    letter-spacing: 0;
+    float: left;
+}
+
+.VHAGoToviewImage {
+    float: left;
+    width: 26px;
+    height: 23px;
+    background: transparent url("../../images/custom/Group_250.svg") 0% 0% no-repeat padding-box;
+}
+
+.VHAExpandImage {
+    float: left;
+    width: 26px;
+    height: 23px;
+    background: transparent url("../../images/custom/Group_252.svg") 0% 0% no-repeat padding-box;
+}
+
+#VHACustomerDetExpand,
+#VHAUsageDetExpand,
+#VHACreditCheckExpand,
+#VHABillDetExpand,
+#VHAActivitiesExpand {
+    float: left;
+    width: 26px;
+    height: 23px;
+    background: transparent url("../../images/custom/Group_246.svg") 0% 0% no-repeat padding-box;
+}
+
+.VHAThreedotsImage {
+    float: left;
+    width: 26px;
+    height: 23px;
+    background: transparent url("../../images/custom/Group_248.svg") 0% 0% no-repeat padding-box;
+}
+
+.VHASmartAgentActivity {
+    float: left;
+    width: 26px;
+    height: 23px;
+    background: transparent url("../../images/custom/Group_98.svg") 0% 0% no-repeat padding-box;
+}
+
+.VHADashboardFloatRight {
+    float: right;
+}
+
+#VHAPostpayRecentSR .ui-jqgrid-bdiv,
+#VHAPostpayRecentSR .ui-jqgrid-hdiv,
+#VHAPostpayOtherServices .ui-jqgrid-bdiv,
+#VHAPostpayOtherServices .ui-jqgrid-hdiv {
+    margin-left: 28px;
+}
+
+
+/*Kathambari - End of code for PostpayDashboard*/
+
+.VHADashBoardLink {
+    /*font: Regular 14px/16px VodafonePTY Bld;*/
+    font: Regular 14px VodafoneRegular;
+    letter-spacing: 0;
+    color: #3289E0;
+    opacity: 1;
+    text-align: right;
+    float: none;
+    text-decoration: underline;
+}
+
+.flex_column_container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly !important;
+    height: 100% !important;
+    margin-left: 4px;
+}
+
+.VHACardPadding .flex_column_container,
+.VHAOverDueAmtCard .flex_column_container,
+.VHARechargeAmtCard .flex_column_container {
+    margin-left: 0px !important;
+}
+
+.flex_row_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between !important;
+    width: 100% !important;
+}
+
+
+/*#vha_dashboard_upgrade_eligible
+{
+    background: transparent url("../../images/custom/VHA_Upgrade_Eligible.svg") 0% 0% no-repeat padding-box;
+    height:37px;
+    width:40px;
+}*/
+
+
+/*#VHA_DashBoard_DOM{justify-content:flex-end !important;font: 18px VodafonePTY;}*/
+
+
+/*#VHA_DashBoard_DueBy{justify-content:flex-start !important;font:18px VodafonePTY;}*/
+
+#VHA_DashBoard_DOM,
+#VHADashboardAssetDetails .flex_row_container .VHAAssetButtons {
+    justify-content: flex-end !important;
+    font: 18px VodafoneRegular;
+}
+
+#VHA_DashBoard_DueBy {
+    justify-content: flex-start !important;
+    font: 14px VodafoneRegular !important;
+}
+
+
+/*.VHADashBold{font: bold 14px VodafonePTY;
+line-height: 20px !important;
+*/
+
+.VHADashBold {
+    font: bold 14px VodafoneRegular;
+}
+#VHAAssetDashBoard{line-height:normal !important;}
+
+#VHAGenericBillDetails .flex_row_container .flex_row_container,
+#VHADashboardAssetDetails .flex_row_container .VHAAssetPropDiv,
+#VHAGenericCreditCheck .flex_row_container,
+#VHAGenericBillDetails .flex_column_container {
+    justify-content: flex-start !important;
+}
+
+#VHAPostpayCustomerDetails>.flex_row_container>div:first-child,
+#VHAPostpayBillDetails>.flex_row_container>div:first-child {
+    /*flex-grow:3 !important;*/
+}
+
+#VHAPostpayCustomerDetails,
+#VHAPostpayBillDetails,
+#VHAPostpayCreditCheck {
+    /*font:15px VodafonePTY;*/
+    font: 15px VodafoneRegular;
+}
+
+#VHAPostpayCustomerDetails .flex_column_container,
+#VHAPostpayBillDetails .flex_column_container {
+    /*justify-content:flex-start !important;*/
+}
+
+.VHADisplayPublicNotes {
+    background: transparent url("../../images/custom/VHA_Public_Notes.svg") 0% 0% no-repeat padding-box;
+    height: 28px;
+    width: 31px;
+    cursor: pointer;
+    /* margin-top: -8px; */
+    margin-left: 10px;
+}
+
+.VHADisablePublicNotes {
+    background: transparent url("../../images/custom/note_icon.svg") 0% 0% no-repeat padding-box;
+    height: 28px;
+    width: 31px;
+    cursor: pointer;
+    /* margin-top: -8px; */
+    margin-left: 10px;
+}
+
+#vha_public_notes_name {
+    /*margin-top:8px !important;*/
+    font-size: 11px !important;
+}
+
+
+/*mani added for dash board right columns*/
+
+.VHARightCardsHeader {
+    /*	background: #FFF;
+
+   box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+
+    border: 1px solid #ccc;
+
+   min-width: 177px;
+
+    min-height: 30px;*/
+    min-width: 200px;
+    min-height: 25px;
+    box-shadow: 0 1px 5px 0 rgba(0, 0, 0, .2);
+    border: 1px solid #ccc;
+    margin: 0px 5px 1px 5px;
+    flex-grow: 1;
+    background: #FFF;
+}
+
+.siebel-MainContainer button.siebui-icon-modifytbui,
+.siebel-MainContainer button.siebui-icon-showpopup,
+.siebel-MainContainer button.siebui-icon-vhadashmodfy {
+    background: none !important;
+    text-decoration: underline !important;
+    border: none !important;
+    float: right;
+    color: #3289E0 !important;
+}
+
+.siebel-MainContainer button.siebui-icon-modifytbui,
+.siebel-MainContainer button.siebui-icon-vhadashmodfy {
+    margin-left: 50% !important;
+}
+
+/*.siebel-MainContainer button.siebui-icon-modifytbui:hover,
+button.siebui-icon-modifytbui:focus,
+.siebel-MainContainer button.siebui-icon-showpopup:hover,
+button.siebui-icon-showpopup:focus,
+.siebel-MainContainer button.siebui-icon-vhadashmodfy:focus,
+.siebel-MainContainer button.siebui-icon-vhadashmodfy:hover {
+    text-decoration: underline !important;
+    border: none !important;
+    color: #3289E0 !important;
+    outline: none !important;
+}*/
+
+.siebel-MainContainer button.siebui-icon-modifytbui[disabled],
+.siebel-MainContainer button.siebui-icon-mbundleandsave[disabled],
+.siebel-MainContainer button.siebui-icon-vhadashmodfy[disabled] {
+    color: grey !important;
+}
+
+#VHAGenericBillDetails button.siebui-icon-vfpaybill:not([disabled]),
+#VHABundleSave button.siebui-icon-mcalcdiscountvalue:not([disabled]),
+#VHABundleSave button.siebui-icon-mrefresh:not([disabled]) {
+    background-color: #D9000D !important;
+    border-color: #D9000D !important
+}
+
+#VHAGenericBillDetails button.siebui-icon-vfpaybill:hover,
+#VHABundleSave button.siebui-icon-mcalcdiscountvalue:hover {
+    color: #D9000D !important;
+    border-color: #D9000D !important;
+    background-color: #FFFFFF !important;
+}
+
+#NBNOffersAcceptButton,
+[aria-label="Asset:Accept"],
+#VHADBManageSS {
+    text-align: center;
+}
+
+[aria-label="Asset:Accept"] {
+    text-align: center;
+    cursor: pointer !important;
+}
+
+.VHAAssetProphyper {
+    margin-left: 10px;
+    text-decoration: underline;
+}
+
+.VHADashboardhyerlink {
+    background: none !important;
+    border: none !important;
+    color: #3289E0 !important;
+}
+
+.vha_dashboard_drilldown a::before {
+    content: '\e904';
+    font-family: oracle;
+    /* font-family: vodafoneptyrg !important; */
+    font-size: 15px;
+    color: #1474bf !important;
+}
+
+.VHAJustContentStart {
+    justify-content: flex-start !important;
+}
+
+.VHAJustContentEnd {
+    justify-content: flex-end !important;
+}
+
+.VHAJustContentCenter {
+    justify-content: center !important;
+}
+
+.VHAJustSpaceAround {
+    justify-content: space-around !important;
+}
+
+.VHAMarginTop {
+    margin-top: 10px;
+}
+
+#VHARetrivebutton,
+#DashBoardPayBillButton [aria-label="Billing Detail:Pay Bill"] {
+    font-weight: bold;
+    width: 94px;
+    color: white;
+    box-shadow: 0px 1px 3px #0000004D;
+    border-radius: 2px;
+    line-height: 32px;
+    height: 32px;
+    background: #D9000D 0% 0% no-repeat padding-box;
+    box-shadow: 0px 1px 3px #0000004D;
+    border-radius: 2px;
+    opacity: 1;
+    cursor: pointer;
+}
+
+#DashBoardPayBillButton [aria-label="Billing Detail:Pay Bill"] {
+    padding-top: 5px !important;
+    font: bold 14px VodafoneRegular !important;
+}
+
+.VHADashboardButton {
+    font-weight: bold;
+    width: 94px;
+    color: white;
+    box-shadow: 0px 1px 3px #0000004D;
+    border-radius: 2px;
+    height: 32px;
+    background: #D9000D 0% 0% no-repeat padding-box;
+    box-shadow: 0px 1px 3px #0000004D;
+    border-radius: 2px;
+    opacity: 1;
+    border: none;
+}
+
+#DashBoardOrderSummary {
+    margin: 10px 0px 0px 0px;
+    text-align: center;
+    font-family: VodafoneRegular;
+}
+
+.VHADashBlueFontColor {
+    color: #3289E0;
+}
+
+#VHAUsageDetailsCard .jqplot-title {
+    font-size: 1em !important;
+}
+
+#VHAUsageDetailsCard .jqplot-target {
+    font-size: 0.8em !important;
+    color: black;
+}
+
+#VHAUsageDetailsCard div.jqplot-data-label {
+    top: 68.5px !important;
+}
+
+.VHADashBoardAppColl {
+    background: transparent url("../../images/custom/Group_246.svg") 0% 0% no-repeat padding-box;
+}
+
+.VHADashBoardAppExp {
+    background: transparent url("../../images/custom/Group_252.svg") 0% 0% no-repeat padding-box;
+}
+
+.MedCardsAdjHeight {
+    height: auto !important;
+    flex-grow: unset;
+    padding: unset;
+}
+
+#TaskInvokingButtons {
+    background: transparent url("../../images/custom/VHATaskInvokingButton.svg") 0% 0% no-repeat padding-box;
+    height: 65px;
+    width: 65px;
+    position: fixed;
+    right: .5%;
+    top: 100px;
+    /*margin-top: -9px;*/
+    float: right !important;
+    cursor: pointer;
+    background-size: cover;
+}
+
+.VHADashboardButtonGrp,
+#VHAUsageDetailsSections {
+    cursor: pointer;
+}
+
+#DashBoardTaskButtons {
+    /* font-family:calibri !important; */
+    font-family: VodafoneRegular !important;
+    font-size: 18px !important;
+}
+
+.VHATaskButtonTitle {
+    font-weight: bold !important;
+    font-size: 18px !important;
+    margin-left: 4px !important;
+}
+
+#DashBoardTaskButtons .flex_column_container * {
+    margin: 5px 0px
+}
+
+.VHADashBoardSmallLabel {
+    font: 14px VodafoneRegular;
+    padding-right: 3px !important;
+    line-height: 20px !important;
+    padding-left: 1px !important;
+}
+
+.VHADashBoardSmallValue {
+    line-height: 20px !important;
+}
+
+.siebel-MainContainer .siebui-applet {
+    box-shadow: none;
+}
+
+.VHAChangeWidth600px {
+    width: 600px !important;
+}
+
+.VHAChangeWidth800px {
+    width: 800px !important;
+}
+
+#VHAHatCatOffers .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-sortable,
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-sortable,
+#VHADiscountOffers .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-sortable,
+#VHABundleSave .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-sortable {
+    color: #4A4D4E !important;
+    font-weight: bold !important;
+    /* font-family: calibri; */
+    font-family: VodafoneRegular !important;
+    font-size: 14px;
+    text-align: center;
+}
+
+#VHAHatCatOffers .ui-jqgrid .ui-jqgrid-btable tr:nth-child(even) td,
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-btable tr:nth-child(even) td,
+#VHADiscountOffers .ui-jqgrid .ui-jqgrid-btable tr:nth-child(even) td,
+#VHABundleSave .ui-jqgrid .ui-jqgrid-btable tr:nth-child(even) td {
+    background-color: #FFF;
+    color: #4A4D4E !important;
+}
+
+#VHAHatCatOffers .ui-jqgrid tr.ui-row-ltr,
+.ui-jqgrid tr.ui-row-rtl,
+.siebel-MainContainer .ui-jqgrid tr.ui-row-ltr,
+.siebel-MainContainer .ui-jqgrid tr.ui-row-rtl,
+#VHADiscountOffers .ui-jqgrid tr.ui-row-ltr,
+.ui-jqgrid tr.ui-row-rtl #VHABundleSave .ui-jqgrid tr.ui-row-ltr,
+.ui-jqgrid tr.ui-row-rtl {
+    border: 1px solid darkgrey;
+    height: 37px;
+}
+
+#VHAHatCatOffers .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-resize,
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-resize,
+#VHADiscountOffers .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-resize,
+#VHABundleSave .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-resize {
+    background-color: #f5f5f5;
+}
+
+#VHAHatCatOffers .ui-th-column,
+.ui-jqgrid .ui-jqgrid-htable th.ui-th-column,
+.siebel-MainContainer .ui-th-column,
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-htable th.ui-th-column,
+#VHADiscountOffers .ui-th-column,
+.ui-jqgrid .ui-jqgrid-htable th.ui-th-column,
+#VHABundleSave .ui-th-column,
+.ui-jqgrid .ui-jqgrid-htable th.ui-th-column,
+#DashBoardOrderSummary .flex_row_container {
+    border: 1px #dddddd solid !important;
+    background-color: #f5f5f5 !important;
+    border-bottom-width: 0px !important;
+}
+
+#VHAHatCatOffers .ui-jqgrid tr.ui-row-ltr td,
+.ui-jqgrid tr.ui-row-rtl td,
+.siebel-MainContainer .ui-jqgrid tr.ui-row-ltr td,
+.siebel-MainContainer .ui-jqgrid tr.ui-row-rtl td,
+#VHADiscountOffers .ui-jqgrid tr.ui-row-ltr td,
+.ui-jqgrid tr.ui-row-rtl td,
+#VHABundleSave .ui-jqgrid tr.ui-row-ltr td,
+.ui-jqgrid tr.ui-row-rtl td {
+    border: 1px #dddddd solid !important;
+    font: 14px VodafoneRegular;
+    border-right-width: 2px !important;
+    text-align: center;
+    border-right-width: 1px !important;
+}
+
+#VHAGenericNBAOffers .ui-jqgrid tr.ui-row-ltr td,
+#VHAGenericNBAOffers .ui-jqgrid tr.ui-row-rtl td {
+    border: 1px #FFF solid !important;
+}
+
+#VHAHatCatOffers .ui-jqgrid .ui-jqgrid-pager,
+#VHADiscountOffers .ui-jqgrid .ui-jqgrid-pager,
+#VHABundleSave .ui-jqgrid .ui-jqgrid-pager {
+    border-top: none !important;
+}
+
+#VHAHatCatOffers .ui-jqgrid .ui-jqgrid-pager .ui-pg-button,
+#VHADiscountOffers .ui-jqgrid .ui-jqgrid-pager .ui-pg-button,
+#VHABundleSave .ui-jqgrid .ui-jqgrid-pager .ui-pg-button {
+    color: #D9000D !important;
+}
+
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-bdiv {
+    overflow-x: hidden !important;
+}
+
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-btable .ui-state-highlight td {
+    background-color: #FFF !important;
+}
+
+.PopupTitleStyle {
+    color: #D9000D !important;
+    font-weight: bold !important;
+    font-family: VodafoneRegular !important;
+    /* font-family:calibri !important;  */
+}
+
+.closebutton {
+    color: black !important;
+}
+
+#VHA_AD_CustAddr {
+    width: 200px;
+    word-wrap: break-word;
+}
+
+.VHARightCards {
+    min-height: 139px;
+}
+
+#VHADashBrdDummy:after {
+    content: '.';
+    visibility: hidden;
+}
+
+#VHADBManageSS .flex_column_container {
+    margin-right: 20px !important;
+}
+
+#VHAPrimaryMSISDN,
+#VHASecondaryIMEI {
+    text-align: left;
+}
+
+.Width50 {
+    width: 50% !important;
+}
+
+
+/*#VHANOKDiv
+{
+	margin-right:15px !important;
+}
+#VHANBNOutage
+{
+	margin-right:35px !important;
+}
+#VHANBNTechType
+{
+	margin-right:12px !important;
+}
+#VHANBNAVC
+{
+	margin-right:10px !important;
+}*/
+
+#VHANBNServiceAddr {
+    width: 203px;
+}
+
+#VHAAssetHeaderBody,
+#BAR {
+    display: flex;
+    justify-content: center;
+}
+
+.AlignLeft {
+    text-align: left !important;
+}
+
+
+/*#VHANBNAssetHEaderBottom
+{
+	padding-top: 7px;
+	/*background: #4A4D4E0F 0% 0% no-repeat padding-box;
+	font: 14px calibri;
+	color: #D0D0D0 !important;
+}*/
+
+.VHADashboardunderline {
+    text-decoration: underline;
+    font-family: VodafoneRegular;
+    font-size: 13px;
+}
+
+.VHADashboardstatusgreencolour {
+    color: rgb(34, 177, 76) !important;
+    font-weight: bold;
+    margin: 0px 5px;
+}
+
+.VHADashboardstatusredcolour {
+    color: red !important;
+    font-weight: bold;
+    margin: 0px 5px;
+}
+
+#VHAAssetDashBoard .ui-icon-seek-next,
+#VHAAssetDashBoard .ui-icon-seek-prev {
+    color: #D9000D;
+    background: #fff !important;
+    /*-webkit-transform: rotate(-90deg) !important;
+	transform: rotate(-90deg);*/
+}
+
+#VHASIMDetails {
+    /* width: 84% !important;*/
+}
+
+#VHACustTypeDiv {
+    width: 75% !important;
+}
+
+#MSISDN,
+#AssetStatus,
+#VHAAssetPin {
+    font-size: 20px !important;
+}
+
+#VHAUpgradeEligiblediv {
+    background: #4A4D4E0F;
+    height: 50%;
+    padding-top: 10px;
+}
+
+#VHANBAOfferdiv {
+    background: white !important;
+    height: 50%;
+    margin-top: 10px;
+}
+
+#VHA_AD_NBAOfferCount {
+    padding: 10px;
+    font-size: 24px;
+}
+
+
+/*mani added for SIT defect*/
+
+.VHACardPadding {
+    padding: 0px;
+}
+
+#VHAAssetDashBoard input[placeholder="Search"] {
+    background-image: url(../../images/esearch_submitsearch.png);
+    background-repeat: no-repeat;
+    background-position: left center !important;
+    padding-left: 25px;
+    background-size: 20px;
+    text-align: left !important;
+}
+
+
+/*#VHACustdiv
+{
+	width:220px !important;
+}*/
+
+#VHAAssetPin {
+    font-weight: unset !important;
+    padding-right: 3px !important;
+}
+
+.VHADashAssetLabels {
+    font-weight: unset !important;
+    font-size: 14px !important;
+    font-family: VodafoneRegular !important;
+}
+
+.VHADashAssetDetailsPadding {
+    padding-left: 3px !important;
+}
+
+.VHADisablePublicNotesLabel {
+    font-weight: unset !important;
+}
+
+.VHAPrepayBar {
+    color: #D0D0D0 !important;
+}
+
+#VHAIMEIDiv {
+    width: 100%;
+}
+
+.VHANBNAssetMinHeight,
+.VHAPPAssetMinHeight {
+    min-height: 35px;
+}
+
+#VHANBAOffersInterfacefailedError,
+#VHAInterfacefailedError {
+    text-align: center;
+    font-size: 15px !important;
+    padding: 25px;
+    /*font-weight:bold;*/
+}
+
+#VHASecondaryIMEIVal input,
+#VHAPrimaryMSISDNVal input {
+    height: 28px !important;
+}
+
+#PaymentMethod {
+    font-size: 26px !important;
+}
+
+#VHA_AD_PlanName {
+    font-size: 18px !important;
+}
+
+#VHA_AD_UpgradeEligibility {
+    padding: inherit;
+    color: #D0D0D0;
+}
+
+.VHAVlineOrders {
+    margin-top: 2px;
+    height: 22px;
+}
+
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-htable .ui-jqgrid-sortable[id="jqgh_VHAActivitiesTable_Description"],
+.siebel-MainContainer .ui-jqgrid tr.ui-row-ltr td[aria-describedby="VHAActivitiesTable_Description"] {
+    text-align: left !important;
+}
+
+#DashBoardPayBillButton {
+    padding-top: 5px;
+    text-align: left;
+}
+
+#VHADBManageSS div:not(#VHASecondaryService) {
+    margin-left: 10px;
+}
+
+input.DashboradWaterrmark {
+    color: #999;
+}
+
+.VHADashHeadermargintop {
+    margin-top: 4px !important;
+}
+
+.siebui-icon-msubmit[title="Asset:Accept"]:disabled {
+    background-color: #dddddd !important;
+    border: 1px solid transparent !important;
+    width: 94px !important;
+    height: 32px !important;
+    font: 14px VodafoneRegular !important;
+}
+
+#NBAOfferPager {
+    border-color: #FFF !important;
+}
+
+#NBNOffersAcceptButton {
+    padding: 9px !important;
+}
+
+#VHAAssetHEaderBottom .VHAVsmallline,
+#VHANBNAssetHEaderBottom .VHAVsmallline {
+    margin-top: 0px !important;
+}
+
+#VHADBManageSS {
+    background: #4A4D4E0F;
+}
+
+#VHASecondaryService {
+    line-height: 34px !important;
+}
+
+#VHADBManageSS>div {
+    margin: 5px 0px;
+}
+
+#DashBoardTaskButtons,
+#DashBoardTaskButtons a {
+    color: #4A4D4E98 !important;
+}
+
+#DashBoardTaskButtons button {
+    color: #4A4D4E98 !important;
+    border: none !important;
+    background: none !important;
+    font-size: 18px !important;
+    font-family: VodafoneRegular !important;
+    text-align: left !important;
+}
+
+#DashBoardTaskButtons button:hover {
+    text-decoration: underline !important;
+}
+
+.siebel-MainContainer .ui-jqgrid .ui-jqgrid-btable td {
+    color: #4A4D4E !important;
+}
+
+svg.usage-svg#donut-chart {
+    display: block;
+    margin: 0 auto;
+}
+
+text.inner-circle.red-text {
+    font-weight: bold;
+}
+
+text.inner-circle.chart-name {
+    font-weight: bold;
+}
+
+text.inner-circle {
+    font-size: 12px;
+}
+
+.arc {
+    cursor: pointer;
+    &:hover {
+        opacity: .85;
+    }
+    text {
+        font-weight: 300;
+        font-size: 12px;
+        color: #fff;
+    }
+}
+
+svg.usage-svg {
+    filter: none !important;
+}
+
+#LaunchCSC_Label a {
+    padding: 8px;
+    font-size: 12px;
+    background: none !important;
+    text-decoration: underline !important;
+    border: none !important;
+    float: right;
+    color: #3289E0 !important;
+    font-family: Arial;
+}
+
+#VHAAssetDetails,
+#VHARoamingVal {
+    margin-left: 5px !important;
+}
+
+.VHAAssetDetailsNBN,
+.VHAAssetDetailsPP {
+    margin-left: 9px !important;
+}
+
+#VHAAssetDashBoard .VHAThreedotsImage,
+.VHADashboardButtonGrp .VHAVsmallline {
+    display: none !important;
+}
+
+.VHADashboardheaderspace {
+    margin-top: 20px !important;
+}
+
+#VHADashGenerateOTP {
+    color: #3289E0 !important;
+    text-align: right;
+    font-size: 13px !important;
+    cursor: pointer;
+}
+#VHADashAuthenticationOTP {
+    color: #3289E0 !important;
+    text-align: left;
+    margin-top: 25px;
+    font-size: 13px !important;
+    cursor: pointer;
+}
+
+#VHAUsageDetailsCard {
+    margin-left: 0px !important;
+}
+
+#VHAUsageDetailsCard .siebui-applet {
+    border: 1px solid #dedede;
+    padding: 2px;
+}
+
+#VHAUsageDetailsSections .VHADashRedFontColor {
+    border-bottom: 3px solid #D9000D;
+    padding: 0 2px 0.25em 2px;
+    margin-bottom: -1px !important;
+}
+
+#VHAUsageDetailsSections {
+    border-bottom: 0.5px solid #dddddd;
+}
+
+.VHAAddVerticalScroll {
+    overflow-y: scroll !important;
+}
+
+.VFDisplayHeight {
+    min-height: unset !important;
+}
+
+#DashBoardOrderSummary .flex_row_container {
+    outline: 1px #dddddd solid !important;
+    border: none !important;
+}
+
+#VHACommOfferFlgVal {
+    margin-left: 3px;
+}
+
+@font-face {
+    font-family: VodafonePTY-Bld;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYBld/VodafonePTYBld.TTF);
+}
+
+@font-face {
+    font-family: vodafonepty-bld-italic;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYBld/VodafonePTYBld\ Italic.TTF);
+}
+
+@font-face {
+    font-family: VodafonePTY-Rg;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYLt/VodafonePTYLt\ Regular.TTF);
+}
+
+@font-face {
+    font-family: vodafonepty-rg-italic;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYLt/VodafonePTYLt\ Italic.TTF);
+}
+
+@font-face {
+    font-family: VodafonePTY-Lt;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYRg/VodafonePTYRg.TTF);
+}
+
+@font-face {
+    font-family: vodafonepty-prtrg-italic;
+    src: url(../../fonts/VodafoneFonts/VodafonePTYRg/VodafonePTYRg\ Italic.TTF);
+}
+
+:root {
+    /* Colors: */
+    --unnamed-color-333333: #333333;
+    --unnamed-color-ffffff: #FFFFFF;
+    --unnamed-color-ebebeb: #EBEBEB;
+    --unnamed-color-e60000: #E60000;
+    --unnamed-color-000000: #000000;
+    --unnamed-color-f4f4f4: #F4F4F4;
+    --unnamed-color-5e2750: #5E2750;
+    --unnamed-color-999999: #999999;
+    --unnamed-color-4a4d4e: #4A4D4E;
+    --unnamed-color-3289e0: #3289E0;
+    --unnamed-color-4b4d4e: #4B4D4E;
+    --unnamed-color-14984c: #14984C;
+    --unnamed-color-eb9700: #EB9700;
+    --unnamed-color-afafaf: #AFAFAF;
+    --unnamed-color-007c92: #007C92;
+    --unnamed-color-a8b400: #A8B400;
+    --unnamed-color-9d2aa0: #9D2AA0;
+    --unnamed-color-d9000d: #D9000D;
+    --unnamed-color-990000: #990000;
+    --unnamed-color-cccccc: #CCCCCC;
+    --unnamed-color-00b0ca: #00B0CA;
+    --unnamed-color-fecb00: #FECB00;
+    --unnamed-color-008a00: #008A00;
+    --unnamed-color-bd0000: #BD0000;
+    --unnamed-color-666666: #666666;
+    /* Font/text values */
+    --unnamed-font-family-vodafonepty-rg: VodafonePTY-Rg;
+    --unnamed-font-family-vodafonepty-bld: VodafonePTY-Bld;
+    --unnamed-font-family-vodafonepty-lt: VodafonePTY-Lt;
+    --unnamed-font-style-regular: Regular;
+    --unnamed-font-size-13: 13px;
+    --unnamed-font-size-14: 14px;
+    --unnamed-font-size-16: 16px;
+    --unnamed-font-size-18: 18px;
+    --unnamed-character-spacing-0: 0px;
+    --unnamed-line-spacing-15: 15px;
+    --unnamed-line-spacing-16: 16px;
+    --unnamed-line-spacing-18: 18px;
+    --unnamed-line-spacing-20: 20px;
+}
+
+
+/* Character Styles */
+
+.unnamed-character-style-1 {
+    font-family: var(--unnamed-font-family-vodafonepty-rg);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-14);
+    line-height: var(--unnamed-line-spacing-16);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-4a4d4e);
+}
+
+.unnamed-character-style-2 {
+    font-family: var(--unnamed-font-family-vodafonepty-rg);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-14);
+    line-height: var(--unnamed-line-spacing-16);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-3289e0);
+}
+
+.unnamed-character-style-3 {
+    font-family: var(--unnamed-font-family-vodafonepty-rg);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-14);
+    line-height: var(--unnamed-line-spacing-16);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-d9000d);
+}
+
+.unnamed-character-style-4 {
+    font-family: var(--unnamed-font-family-vodafonepty-bld);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-13);
+    line-height: var(--unnamed-line-spacing-15);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-eb9700);
+}
+
+.unnamed-character-style-5 {
+    font-family: var(--unnamed-font-family-vodafonepty-bld);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-16);
+    line-height: var(--unnamed-line-spacing-18);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-14984c);
+}
+
+.unnamed-character-style-6 {
+    font-family: var(--unnamed-font-family-vodafonepty-bld);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-16);
+    line-height: var(--unnamed-line-spacing-18);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+}
+
+.unnamed-character-style-7 {
+    font-family: var(--unnamed-font-family-vodafonepty-bld);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-18);
+    line-height: var(--unnamed-line-spacing-20);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-14984c);
+}
+
+.unnamed-character-style-8 {
+    font-family: var(--unnamed-font-family-vodafonepty-lt);
+    font-style: var(--unnamed-font-style-regular);
+    font-size: var(--unnamed-font-size-14);
+    line-height: var(--unnamed-line-spacing-16);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-4a4d4e);
+}
+
+.applet-from {
+    padding: 10px;
+    /*border: 1px solid #D4D4D4;*/
+    margin: 20px;
+    position: relative;
+    background: var(--unnamed-color-f4f4f4) 0% 0% no-repeat padding-box;
+    background: #F4F4F4 0% 0% no-repeat padding-box;
+    opacity: 1;
+}
+
+.applet-title {
+    font: Regular var(--unnamed-font-size-18)/var(--unnamed-line-spacing-20) var(--unnamed-font-family-vodafonepty-bld);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+    text-align: left;
+    font: 18px VodafonePTY Bld;
+    letter-spacing: 0px;
+    color: #000000;
+    opacity: 1;
+}
+
+.applet-title-data-label {
+    text-align: left;
+    font: Bold 16px VodafoneRegular !important;
+    letter-spacing: 0px;
+    color: #5E2750;
+    opacity: 1;
+	margin-right:20px;
+}
+
+.applet-link {
+    font: Regular var(--unnamed-font-size-14)/var(--unnamed-line-spacing-16) var(--unnamed-font-family-vodafonepty-rg);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-3289e0);
+    text-align: left;
+    font: 16px VodafonePTY Rg;
+    letter-spacing: 0px;
+    color: #3289E0;
+    opacity: 1;
+	cursor: pointer;
+}
+
+.field-label,.field-label input {
+    font: Regular var(--unnamed-font-size-14)/var(--unnamed-line-spacing-16) var(--unnamed-font-family-vodafonepty-rg);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-4a4d4e);
+    text-align: left;
+    /*font: 16px VodafonePTY Rg;*/
+	font: 16px VodafoneRegular !important;
+    letter-spacing: 0px;
+    color: #4A4D4E;
+    opacity: 1;
+    padding: 10px 10px 10px 0px;
+}
+
+.billing-account .field-label-override {
+    min-width: 120px;
+    min-height: 22px;
+}
+
+.applet-button {
+    border-radius: 5px;
+    opacity: 1;
+    text-align: center;
+    font: 16px VodafoneRegular !important;
+    letter-spacing: 0px;
+    opacity: 1;
+    padding: 8px 16px;
+    /*max-width: 120px;*/
+    max-height: 24px;
+	border: 1px solid #d4d4d4 !important;
+	/*min-width: 80px;*/
+	min-width: 11%;
+}
+#VHAExistingBill
+{
+    float:right; 
+    top:20px;
+}
+.applet-button-active {
+    color: #FFFFFF;
+    background: #E60000 0% 0% no-repeat padding-box;
+	
+}
+
+.applet-button-passive {
+    color: #4a4d4e;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 1px solid #999999;
+    cursor: pointer;
+	font: 16px VodafonePTY Rg;
+}
+.applet-button-readonly{
+background: #EBEBEB 0% 0% no-repeat padding-box;
+border: 1px solid #999999;
+pointer-events:none;
+border-radius: 5px;
+}
+.parent-controls-container {
+    display: flex;
+    padding: 15px 0 15px 0;
+}
+
+.input-field {
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: 1px solid var(--unnamed-color-999999);
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    opacity: 1;
+    min-height: 32px;
+    max-height: 32px;
+}
+.field-label input{border-radius:8px !important}
+.input-margin-left {
+    margin-left: 20px;
+	/*margin-bottom: 20px; // Added for static2waysmsmsg*/
+}
+
+.applet-label-input-control {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field-label {
+    padding-bottom: 5px;
+	font: 16px VodafoneRegular !important;
+    letter-spacing: 0px;
+    color: #4A4D4E;
+    opacity: 1;
+}
+
+.feature-config .field-label-override {
+    min-width: 255px;
+}
+
+.applet-subsection {
+    background: var(--unnamed-color-ffffff) 0% 0% no-repeat padding-box;
+    border: 1px solid var(--unnamed-color-999999);
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000033;
+    border: 1px solid #999999;
+    opacity: 1;
+    width: 100%;
+    padding: 10px;
+}
+
+.feature-config .vcol-1 {
+    min-width: 50%;
+}
+
+.feature-config .vcol-2 {
+    min-width: 10%;
+}
+
+.feature-config .vcol-3 {
+    min-width: 10%;
+}
+
+.feature-config .vcol-4 {
+    min-width: 30%;
+}
+
+.item-label-title {
+    text-align: left;
+    font: Bold 16px VodafoneRegular !important;
+    letter-spacing: 0px;
+    color: #000000;
+    opacity: 1;
+}
+
+.item-checkbox-label {
+    font: 15px VodafoneRegular !important;
+    letter-spacing: 0px;
+    color: #4A4D4E;
+    opacity: 1;
+    margin-left: 10px;
+}
+
+.input-checkbox:checked {
+    opacity: 1;
+    display: none
+}
+.item-checkbox-label {
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    background-size: auto 100%;
+    height: 20px;
+    background-repeat: no-repeat;
+    border-radius: 3px;
+    vertical-align: middle;
+	font:15px VodafoneRegular !important;
+}
+
+.input-checkbox:checked+.item-checkbox-label {
+    background-position: left center;
+    background-image: url(../../images/custom/Group_1492.png);
+    background-size: auto 20px;
+    padding-left: 25px;
+    margin-left: 0px;
+}
+
+.product-selection .vcol-2 .input-override,
+.product-selection .vcol-3 .input-override,
+.product-selection .vcol-4 .input-override {
+    width: 80%;
+}
+
+.TransAuthTitle{
+	    margin: 0 0 10px 0;
+}
+
+.applet-title-data
+{margin: 15px 0 15px 0;}
+
+.new-billing-account
+{ /*margin-left: 20px;*/}

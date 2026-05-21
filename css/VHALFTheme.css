@@ -1,0 +1,3041 @@
+#VFSsjProgBar {
+	width: 100%;
+	padding: 0 80px;
+	box-sizing: border-box;
+}
+
+#VFSsjProgBar .progress-container {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+#VFSsjProgBar .step {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 32px;
+	position: relative;
+	flex-shrink: 0;
+
+}
+
+#VFSsjProgBar .circle {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	border: 2px solid #A3A3AD !important;
+	background: white;
+	display: flex;
+
+	align-items: center;
+	justify-content: center;
+	color: var(--colour-interactive-enabled, #063B68);
+	text-align: center;
+	font-family: Arial;
+	font-size: 14px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+#VFSsjProgBar .step.completed .circle, #VFSsjProgBar .step.active .circle {
+	color: #FFFFFF;
+	cursor: pointer;
+	border-radius: 999px;
+	border: 2px solid #005EA5 !important;
+	background: #063B68;
+}
+
+#VFSsjProgBar .step.completed .circle {
+	content: 'âœ”';
+}
+
+#VFSsjProgBar .step.visited .circle {
+	background: #6a52b885;
+	color: white;
+}
+
+#VFSsjProgBar .label {
+	margin-top: 8px;
+	font-size: 12px;
+	width: max-content;
+	max-width: 110px;
+	white-space: normal;
+	color: var(--colour-interactive-enabled, #063B68);
+	text-align: center;
+	font-family: Arial;
+	font-size: 14px;
+	font-style: normal;
+	font-weight: 400;
+}
+
+#VFSsjProgBar .connector {
+	flex: 1;
+	height: 3px;
+	background: #A3A3AD;
+	margin: 0 10px;
+}
+
+#VFSsjProgBar .connector.completed {
+	background: #005EA5;
+}
+
+.FormSection {
+border-bottom: none !important;
+  text-decoration: none !important;
+}
+/**SBABU - SSJ Fullfillment changes - Start*/
+.ssj-btn-groups, .ssj-btn-group1, .ssj-btn-group2 {
+    display: flex;
+}
+.ssj-btn-group2
+{
+    margin-left:auto;/*Kovid:Changed from 1090px to auto*/
+}
+ .ssj-btn-groups{
+     background-color: white;
+     /*border: 1px solid #808080ff;
+     border-radius: 0.25rem;*/
+	padding:5px;
+ }
+.siebui-taskui-playbar-bottom,
+.siebui-taskui-playbar-top {
+    Text-align: center !important;
+   background-color: grey;
+    padding: 0px;
+}
+.VHAParentSessionssj {
+    display: flex;
+    margin: 5px 0;
+    padding: 15px 5px 5px 0px;
+    border-radius: 4px !important;/*vy added for defect 6718*/
+    gap: 4px !important;/*vy added for defect 6718*/
+    height: auto;
+    background-color: #FFFFFF;/*vy added for defect 6718*/
+	box-shadow: 0px 2px 12px 0px rgba(0, 0, 0, 0.08);/*vy added for defect 6718*/
+    font-family: VodafoneRegular;
+    font-size: 16px !important;
+}
+
+#VHASessionApplet {
+    border: 0px solid rgba(94, 39, 80, 1); 
+    /*border-radius: 10px;*/
+    padding: 1px !important;
+    margin-top: 1px !important;
+}
+.siebui-applet-taskui-h {
+    width: 100%;
+    display:none;
+}
+.siebui-applet{
+	box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.08) !important;
+	padding: var(--padding-xxlarge) !important;
+	border-radius: var(--radius-xxsmall);
+}
+.siebui-applet:has(#VHASessionApplet) {
+    background-color: #F0F2F5 !important;
+    margin-top: -50px;
+}
+/**SBABU - SSJ Fullfillment changes - End*/
+/*ganesh_18/11/2025 - Customer Details*/
+.vha-sfj-C1-row1 {
+    background-color: #ffffff;
+    min-height: 100px;
+    padding: var(--padding-xxlarge);
+    border-radius: var(--border-radius-xxsmall);
+}
+
+/*Kovid: Added for validation messages*/
+.vha-inline-error {
+    color: red;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 4px;
+    position: relative;
+    display: block;
+}
+
+.vha-ssj-dialogbox{
+	border: 2px solid red;
+    background: #FFE6E6;
+    color: black;
+    display: none;
+    /*width: 90%;*/
+    margin-left: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.vha-errmsg-ln{
+	padding: 1rem;
+    border-radius: 0.3rem;
+    font-weight: 400;
+    font-size: medium;
+}
+
+
+/*Tulasi-Angana added for SSJ 1st page*/
+/* Parent container that holds multiple ColumnForm blocks */
+.vha-sfj-maincontainer,.vha-sfj-maincontainer_manual, .FormGrid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr); /* Always 3 equal columns */
+	gap: 30px; /* Space between columns */  /*defect-6729*/
+	width: 100%;  /*defect-6729*/
+	padding-top: 5px;
+	box-sizing: border-box;
+	padding-left: 2px;
+}
+/* For sections that need 3 columns (e.g., Create New Customer Account) */
+/*.vha-sfj-maincontainer.three-columns {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.FormGrid.three-columns {
+  grid-template-columns: repeat(3, 1fr);
+}*/
+
+/* Each form item */
+.FormItemVertical {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 2px;
+}
+
+/* Label styling */
+.FormItemVertical [od-property="DisplayName"] {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input container */
+.VHASessionInput {
+  width: 100%;
+  white-space: nowrap;
+}
+
+.VHASessionInput input,
+.VHASessionInput select
+{
+  width: 100%;
+  /*padding: 8px;*/
+  padding-top: 8px;    /*padding to padding top,bottom,left and right changes for defect 6729 /* Chandrika*/
+  padding-bottom: 8px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;    /*defect-6729*/
+  box-sizing: border-box;
+  width: 400px !important;
+  height: 36px;
+}
+.VHASessionInput input[type="radio"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+  height: 36px;
+}
+
+.SFJHeading{
+	font-style:normal;
+	font-size:24px;
+	font-weight:400;
+	color:#002244;
+}
+.vha-sfj-C1-Row1,.vha-sfj-C1-Row2,.vha-sfj-C1-Row3,.vha-sfj-C1-Row4,.vha-sfj-C1-Row5,.vha-sfj-C1-Row6
+	{
+	/*background-color: #ffffff;
+    min-height: 100px;
+    padding: var(--padding-xxlarge);
+    border-radius: var(--border-radius-xxsmall);*/
+	flex: 1;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+	padding:10px;
+	margin:10px;
+	}
+
+	
+
+/*div[title="VHA SSJ Capture Customer Details Toggle Form Applet Person TBUI"] {
+    background-color: transparent !important;
+}*/
+
+.AlertBodyText{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    background-color: #E6EFF6;
+    border: 1px solid #005EA5;
+    border-radius: 4px;
+    /* padding: 16px 20px; */
+    padding: 12px 16px 12px 16px;
+    max-width: 370px;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+/*div[title="VHA Capture Customer Details Toggle Form Applet Corporate OUI - SSJ"] {
+    background-color: transparent !important;
+}
+div[title="VHA SSJ Capture Customer Details Toggle Form Applet Person TBUI"] {
+    background-color: transparent !important;
+}
+div[title="Customer Type Form Applet"] {
+    background-color: transparent !important;
+	border: 0px;
+}*/
+div[title-preserved="VF Capture Customer Details – TBUI – ID Scan Disabled"] #CustDetails div[id^="s_S_"]{
+	background-color: transparent !important;
+	padding-left: 0px !important;
+    width: 100%;
+    margin-left: 0px !important;
+    padding-bottom: 0px !important;
+    margin-bottom: 0px !important;
+	box-shadow: none !important;
+}
+div[title-preserved="VF Connection Wizard View - Credit Check – TBUI"] .VFssj-page div[aria-label="Credit Check in VFHideHiddenApp"] div[id^="s_S_"]
+{
+	background-color: transparent !important;
+    padding-left: 0px !important;
+    width: 100%;
+    margin-left: 0px !important;
+    padding-bottom: 0px !important;
+    margin-bottom: 0px !important;
+	box-shadow: none !important;
+}
+div[title-preserved="VF Connection Wizard View - Credit Check – TBUI"] .VFssj-page div[aria-label="Items in cart in Credit Check"] div[id^="s_S_"]
+{
+	margin-left: 10px !important;   
+}
+div[title-preserved="VF Connection Wizard View - Credit Check – TBUI"] .VFssj-page div[aria-label="Financial Profile in VFHideHiddenApp"] div[id^="s_S_"]
+{
+	background-color: transparent !important;
+    padding-left: 0px !important;
+    width: 100%;
+    margin-left: 0px !important;
+    padding-bottom: 0px !important;
+	padding-top: 0px !important;
+    margin-bottom: 0px !important;
+	margin-top: 0px !important;
+	box-shadow: none !important;
+}
+#VFSsjSessionDetails div[id^="s_S_"]
+{
+	background-color: transparent !important;
+	padding-left: 0px !important;
+	width: 100%;
+	margin-left: 0px !important;
+	/* padding-bottom: 0px !important; */
+	padding-top: 0px !important;
+	/* margin-bottom: 0px !important; */
+	margin-top: 0px !important;
+	box-shadow: none !important;
+}
+#VFSsjNavigation div[id^="s_S_"]
+{
+	margin-left: 10px !important;   
+}
+/*.ColumnForm
+{
+    padding-right:150px;
+}*/
+ 
+ 
+.IDVisualReferenceImage{height: 250px;
+    padding-left: 50px;}
+ 
+.VHASessionInput span {
+    display: inline-block; /* Make RAF Code control inline */
+    vertical-align: middle;
+    width: auto; /* Let Siebel control decide width */
+}
+ 
+.VHASessionInput button {
+    display: inline-block; /* Keep button inline */
+    vertical-align: middle;
+    margin-left: 8px; /* Space between input and button */
+}
+
+.VHASessionInput input[type="radio"] {
+    width: auto !important;
+    height: auto;
+    transform: scale(1.5);
+	accent-color: #063B68;/*samalaG Defect-6757*/
+}
+
+
+/*ganesh chary for session applet*/
+
+.VHABackground {
+   background-color: #fff;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 55px;
+    padding-bottom: 15px;
+    color: #1a3c5a;
+	}
+	
+.VHABoldcontrols{
+    /* font-size:large; */
+    /* font-weight: bold; */
+	text-align: left !important;
+	width: 30% !important;
+	color: #002244;
+}
+
+.VHAFlapwidth1 {
+border-right: none !important;
+flex: 125px !important;
+}
+
+.VHAFlapwidth2{
+flex: 195px !important;
+}
+
+.VHAParentSessionssj {
+    padding-left: 20px !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+    padding-right: 20px !important;
+    color: #002244 !important;
+}
+	
+.VHATopsessionchild{
+flex: 2.1 2.2px !important;
+}
+
+.VHAinsideconnections {
+    display: flex  !important;
+    justify-content: space-evenly  !important;
+    margin-bottom: 4px  !important;
+    font-size: medium  !important;
+    padding-left: 140px  !important;
+    width: min-content  !important;
+}
+
+.VHAControlalign{
+	    font-size: 20px !important;
+	    margin-left: 15px  !important;
+		}
+		
+		
+	
+.VHAParentconnections{
+	    display: flex  !important;
+	}
+	
+.VHAInline {
+	    display: flex  !important;
+		}
+
+.VHASessionAppletParentFlap {
+border-bottom: none !important;
+}
+
+#VHASessionApplet input { 
+  color: #002244 !important;
+  opacity: 1 !important;
+}  
+
+
+/*----------------------*/
+.vha-sfj-ValidateBtns
+{
+    width: 81px;
+    border-radius: 4px;
+    height: 38px;
+    color: #ffff;
+    background-color: #002244;
+}
+.VHASessionInput input[aria-labelledby^="Is_Decision_Maker"] ~ span
+{
+	padding-inline: 10px;
+}
+.VHASessionInput input[aria-labelledby^="Customer_Segment"] ~ span
+{
+	padding-inline: 10px;
+}
+.vha-ssj-CustomerSegment {
+	display: inline-flex;
+	padding-bottom: 20px;
+}
+.VHASessionInput input[aria-labelledby^="ABN/ACN"]
+{
+	width: 291px !important;
+}
+.VHASessionInput button[data-display="Change address"]
+{
+	background-color: #002244;
+    color: #ffff;
+    margin-left: 0px !important;
+}
+.vha-ssj-paddingtop
+{
+padding-top: 100px;
+}
+.vha-ssj-info-pass{
+	content: url("../../images/custom/vha-scj_Info_16_16.svg");
+    object-fit: contain;
+    height: 20px;
+    width: 22px;
+    border: none;
+}
+/* Parent container for each section */
+.FormGridExist {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Always 3 equal columns */
+    gap: 40px; /* Space between columns */
+    width: 100%;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+/* Each column stacks fields vertically */
+.ColumnFormExist {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Space between fields */
+}
+
+/* If section has only 2 columns, just add two ColumnFormExist divs.
+   The third column will remain empty automatically. */
+
+/* Each field: label and input inline */
+.FormItemVerticalExist {
+    display: flex;
+    align-items: center; /* Align label and input vertically */
+	max-width: 500px;
+}
+
+/* Label styling */
+.FormItemVerticalExist span {
+    width: 200px; /* Fixed width for labels */
+    font-weight: 600;
+    /*margin-right: 10px;*/
+    display: inline-block;
+}
+
+/* Input styling */
+.FormItemVerticalExist input[type="text"],
+.FormItemVerticalExist select:not(#addressSelect) {
+    border: none !important;
+    outline: none !important;
+    background-color: #fff;
+    padding: 0px 10px !important;
+    flex: 1; /* Take remaining space */
+    box-shadow: none !important;
+}
+
+/* Heading and edit button alignment */
+.vha-sfj-Editbtns {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+.FormItemVerticalExist input[type="text"]:focus,
+.FormItemVerticalExist select:focus {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+.custom-form-wrapper input[type="text"],
+.custom-form-wrapper select,
+.custom-form-wrapper textarea {
+    color: #000 !important; /* Force black text */
+    font-weight:400 !important;
+    font-style:normal !important;
+    font-famialy:Arial !important;
+    font-size:small;
+}
+
+/* If Siebel uses disabled or readonly */
+.custom-form-wrapper input[disabled],
+.custom-form-wrapper input[readonly] {
+    color: #000 !important; /* Override grey */
+    opacity: 1 !important;  /* Remove faded look */
+    font-weight:400 !important;
+    font-style:normal !important;
+    font-famialy:Arial !important;
+    font-size:small;
+}
+.vha-sfj-paddingtop-id
+{
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+.vha-display-inlineflex {
+    display: inline-flex!important;
+}
+.VHASessionInput button[data-display="Withdraw"]{
+	width: 100px;
+	height: 37px;
+	border-radius:6px;
+	background-color:#002244;
+	color:white !important;
+}
+.VHASessionInput button[data-display="Accept Conditions"]{
+	width: 150px;
+	height: 37px;
+	border-radius:6px;
+	background-color:#002244;
+	color:white !important;
+}
+.VHASessionInput button[data-display="Reject Conditions"]{
+	width: 150px;
+	height: 37px;
+	border-radius:6px;
+	background-color:#002244;
+	color:white !important;
+}
+.VHASessionInput button[data-display="Submit Credit Check"]
+{
+	width: 160px;
+	height: 37px;
+	border-radius:6px;
+	background-color:#ff0000;
+	color:white !important;
+}
+.ValidateandAdd button[data-display^="Validate"] {
+	float: left !important;
+	background-color: #E60000 !important; 
+	color: #ffffff !important;
+	border: none !important;
+	border-radius: 6px !important;
+	padding: 8px 12px !important;
+	font-size: 14px !important;
+	display: inline-block !important;
+	margin-left: 0 !important;
+	margin-top: 10px;
+}
+.VHASessionInput button[data-display="Refresh"] {
+    width: 105px;
+    height: 37px;
+    border-radius: 6px;
+    background-color: #002244;
+    color: white !important;
+    position: relative; /* Needed for pseudo-element positioning */
+}
+
+.VHASessionInput button[data-display="Refresh"]::before {
+    content: ""; /* Empty because we'll use background-image */
+    display: inline-block; /* Makes it behave like an element */
+    width: 20px; /* Adjust size */
+    height: 20px;
+    background-image: url("../../images/custom/refreshIcon.svg");
+	filter: brightness(0) invert(1);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 4px; /* Space between icon and text */
+    vertical-align: middle; /* Align with text */
+}
+.VHASessionInput button[data-display="Reset"] {
+    width: 105px;
+    height: 37px;
+    border-radius: 6px;
+    background-color: #002244;
+    color: white !important;
+    position: relative; /* Needed for pseudo-element positioning */
+}
+
+.VHASessionInput button[data-display="Reset"]::after {
+    content: ""; /* Empty because we'll use background-image */
+    display: inline-block; /* Makes it behave like an element */
+    width: 20px; /* Adjust size */
+    height: 20px;
+    background-image: url("../../images/custom/InfoCircle.svg");
+	filter: brightness(0) invert(1);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 4px; /* Space between icon and text */
+    vertical-align: middle; /* Align with text */
+}
+
+.vha-sfj-reaonlyapplet input:not([aria-labelledby^="Ready_To_Pay_Upfront_Label_"]), .vha-sfj-reaonlyapplet textarea{
+border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+    color: #000 !important;
+    font-size: inherit !important;
+    padding: 0 !important;
+    resize: none !important;       /* Disable resize handle */
+    overflow: hidden !important;
+	max-width:250px;
+	height:20px !important;
+}
+ 
+.vha-sfj-reaonlyapplet input[type="checkbox"]{
+width:15px !important;
+	padding-left:10px !important;
+}
+/*KT: Added to exclude prepayment header*/
+.vha-sfj-reaonlyapplet:not(.vha-sfj-prepay-header) span[id]{
+max-width:200px !important;
+	min-width:180px;!important;
+}
+ 
+.vha-sfj-reaonlyapplet .ColumnForm{
+max-width:400px;
+}
+
+
+ 
+.ssj-ex-cr-chk input[type="checkbox"]{
+	width:16px !important;
+	padding-left:10px !important;
+}
+ 
+.ssj-cr-chk-es-vd-btn a,.ssj-cr-chk-occ-vd-btn a{
+	display: inline-block;
+    padding: 9px 18px;
+    text-decoration: none;
+    border: 1px solid #a19e9e;
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+	margin-left:8px;
+}
+.ssj-fulflmnt-inline-flex-gap10 {
+	display: inline-flex;
+    gap: 10px;
+}
+.ssj-empstat-viewdef-btn button,.ssj-empocc-viewdef-btn button{
+	background-color:white !important;
+	color: black !important;
+	border: 1px solid #727780 !important;
+	padding:5px 10px;
+	font-size: 14px;
+	width: 135px;
+	height: 36px;	
+}
+/*SBABU*/
+$(".FormItemVerticalExist").find("input").parent().find(".siebui-icon-dropdown").removeClass();
+$(".FormItemVerticalExist").find("input").parent().find(".siebui-icon-pick").removeClass();
+$(".FormItemVerticalExist").find("input").parent().find(".siebui-icon-date").removeClass();		
+
+
+.ssj-cr-chk-dis {
+display:inline-block;
+} 
+
+/*Kovid: Updated as per Figma*/
+.ssj-cr-chk-dis span{
+	/* font-weight: bold; */
+	/* padding: 10px 10px; */
+	margin-top: -155px;
+	/* font-size: 14px !important; */
+	justify-content: center;
+	/* display: flex; */
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+}
+.ssj-cr-chk-dis textarea{
+	border: none !important;
+	background: transparent !important;
+	box-shadow: none !important;
+	overflow: hidden;
+	color: #000 !importantt;
+	font-weight: normal;
+	font-size: 15px !important;
+	padding: 8px !important;
+	resize: none !important;
+	margin-left: 10px !important;
+	width: 1400px !important;
+	outline: none !important;
+}
+.FormItemVerticalExist img[alt="Required Field"] {
+	display: none !important; 
+}
+.vha-sfj-Editbtns button[data-display="Edit"] {
+    background-color:black;
+}
+.ssj-emp-dur-yr, .ssj-emp-dur-mon{
+	display: flex;
+	flex-direction: column-reverse;
+}
+.ssj-emp-dur-yr input, .ssj-emp-dur-mon input{
+	width:200px !important
+}
+.ssj-cr-chk-emp-dts-dur{
+	display: inline-flex;
+    gap: 10px;
+}
+.ssj-cr-chk-emp-dur-res-mon{
+	/* display:inline-flex !important; */
+	flex-direction: row;
+	margin-top: 10px;
+}
+.ssj-cr-chk-dur-emp-dtls{
+	margin-top:33px;
+}
+
+/*Kovid: Updated as per figma*/
+.ssj-cr-chk-emp-dur-res-mon span{
+	width: -webkit-fill-available;
+	/*font-weight: bold;
+	font-size: 13px;*/
+	justify-content: center;
+	display: flex;
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+	
+}
+.ssj-res-emp-mon input{
+	width:60px !important;
+	outline:none !important;
+	border: none !important;
+	background:transparent !important;
+	color:black !important;
+	margin-top:-5px;
+}
+.VHASessionInput span[class="dot_Class_Active"]
+{
+	margin-top:0px !important;
+}
+.VHASessionInput span[class="AddressStatusStyle"]
+{
+	color: green;
+}
+.VHASessionInput input[aria-label="Address Status"]
+{
+	display:none !important;
+}
+.VHASessionInput input[aria-label="Shipment Address Status"]
+{
+	display:none !important;
+}
+
+.vha-ssj-crck-add-dur-yr, .vha-ssj-crck-add-dur-mon{
+	display: flex;
+	flex-direction: column-reverse;
+}
+.vha-ssj-crck-add-dur-yr input, .vha-ssj-crck-add-dur-mon input{
+	width:200px !important
+}
+.vha-ssj-crck-emp-add-dur{
+	display: inline-flex;
+    gap: 10px;
+}
+.vha-ssj-cr-chk-emp-addr-res{
+	flex-direction: row;
+	padding-top: 10px;
+	padding-bottom: 15px;
+}
+
+.vha-ssj-cr-chk-emp-addr-res-val input[type="text"] {
+    text-align: center !important;
+}
+
+/*Kovid:Updated below class as per figma*/
+.vha-ssj-cr-chk-emp-addr-res span{
+	/*width: -webkit-fill-available;
+	font-weight: bold;
+	font-size: 13px;*/
+	justify-content: center;
+	/*display: flex;*/
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+}
+.vha-ssj-cr-chk-emp-addr-res-val input{
+	width:60px !important;
+	outline:none !important;
+	border: none !important;
+	background:transparent !important;
+	color:black !important;
+	margin-top:-5px;
+}
+.vha-ssj-cr-chk-dur-addr-dtls{
+	margin-top:40px;
+}
+
+.ssj-hide-icon::before {
+        display: none!important;
+    }
+.ssj-border-none{
+border:none!important;
+}
+.vha-ssj-cr-chk-res-sts{
+	margin-top:40px;
+}
+
+.vha-ssj-cr-chk-per-res{
+	margin-top:10px;
+}
+.vha-ssj-cr-chk-per-res-op{
+	padding:8px;
+}
+.vha-ssj-cr-chk-per-res-op span{
+	padding-left: 15px;
+    padding-bottom: 6px;
+}
+.vha-ssj-cr-chk-sales-dtls{
+	display: inline-flex;
+    gap: 10px;
+}
+.vha-ssj-crck-cap-c input,.vha-ssj-crchk-in-us input{
+	width:370px !important;
+	height:33px !important;
+	background-color:white !important;
+	color:black!important;
+}
+.vha-ssj-cr-chk-emp-addr-res span{
+	white-space: nowrap;
+}
+
+.ssj-cr-chk-es-vd-btn input, .ssj-cr-chk-occ-vd-btn input{
+	width: 300px !important;
+}
+
+
+.ssj-cr-chk-prv-addr span{
+	font-size:14px;
+}
+
+.ssj-cr-chk-prv-addr-val input{
+	width:420px !important;
+	height:33px !important;
+}
+.vha-ssj-cr-chk-cur-addr-p {
+    display: flex !important;
+    flex-direction: row;
+    margin-top: 30px;
+}
+/*Kovid: Updated below code per figma*/
+.vha-ssj-cr-chk-cur-addr-p span{
+	/* white-space: nowrap !important;
+	font-weight:bold;
+	font-size:15px !important; */
+	justify-content: center;
+	/* display: flex; */
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+}
+.vha-ssj-cur-addr-pl-val{
+	width:200px;
+	margin-left:10px;
+}
+/*.vha-ssj-ba-one, .vha-ssj-ba-two {
+	width:350px !important;
+	display:flex !important;
+	flex-direction:column !important;
+	gap:5px !important;
+}
+
+.vha-ssj-ba-name span, .vha-ssj-ba-acc-num span, .vha-ssj-ba-status span, .vha-ssj-ba-pm span, .vha-ssj-ba-pin span{
+	color:#333333 !important;
+	font-size:14px !important;
+	font-weight: bold !important;
+	width:125px !important;
+}
+.vha-ssj-ba-two{
+	margin-left:-80px !important;
+}
+.vha-ssj-bill-acc-div{
+	gap:5px !important;
+}
+.vha-ssj-bill-addr-p{
+	margin-top:25px !important;
+	max-width:920px !important;
+	margin-bottom:10px !important;
+}
+.vha-ssj-bill-addr-cus-dtls{
+	max-width:350px;
+}*/ 
+.vha-ssj-bill-add-man-addr-Chk input,.vha-ssj-bill-add-sm-pr-aadr-Chk input{
+	width:23px !important;
+}
+.vha-ssj-bill-add-man-addr-Chk{
+	margin-top:8px !important;
+}
+.vha-ssj-bill-add-man-addr-Chk span,.vha-ssj-bill-add-sm-pr-aadr-Chk span{
+	margin-top:-10px !important;
+}
+.customHeading1{
+	color: var(--colour-content, #002244); 
+	font-size: 36px; 
+	font-family: Arial; 
+	font-weight: 400; 
+	line-height: 42px; 
+	word-wrap: break-word;
+	padding-top:30px;
+	padding-left: 5px;
+}
+.customHeading2{
+	color: var(--colour-content, #002244); 
+	font-size: 30px; 
+	font-family: Arial;
+	font-weight: 400; 
+	line-height: 36px; 
+	word-wrap: break-word;
+	padding-top:15px;
+	padding-left: 5px;
+    	padding-bottom: 15px;
+}
+/*.vha-ssj-bill-setup-p{
+	max-width:920px !important;
+	margin-top:18px;
+}*/
+.vha-ssj-billsetup-info-icon{
+	content: url("../../images/custom/vha-scj_Info_16_16.svg");
+    object-fit: contain;
+    height: 20px;
+    width: 20px;
+    border: none;
+	padding-right:20px;
+}
+.vha-ssj-bill-setup-txt{
+	border: 1px solid #002244; 
+    background-color: #E6EFF6;
+    font-size: 16px;
+    padding: 12px;
+    display: flex;
+    height: 20px !important;
+    /* padding-top: 5px; */
+    border-radius: 4px;
+    font-weight: 400;
+	margin: 10px 0px;
+	border-color: #005EA5;
+}
+.vha-ssj-bill-setup-an-inp input{
+	width:360px !important;
+}
+
+.vha-ssj-bill-setup-acc-num-flex{
+	display:flex;
+}
+.vha-ssj-bill-set-pay-term,.vha-ssj-bill-set-acc-type{
+	display:flex;
+	flex-direction:row !important;
+	width:250px;
+}
+.vha-ssj-bill-set-pay-term{
+	margin-top:15px;
+}
+.vha-ssj-bill-dyls-rsn-nt input{
+	height:117px !important;
+}
+
+.vha-ssj-bill-set-pay-term span, .vha-ssj-bill-set-acc-type span{
+	font-weight:bold !important;
+	font-size:14px !important;
+}
+.vha-ssj-bill-set-pay-term-pr-val{
+	margin-left:30px;
+}
+.vha-ssj-bill-set-acc-type-pr-val{
+	margin-left:16px
+}
+
+.CCPaddress{
+	padding-top:25px;
+}
+
+.CCPaddress .label {
+	justify-content: center;
+	flex-direction: column;
+	color: var(--color-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+	padding-top: 20px;
+}
+
+.CCPaddress .val{
+	padding-left:15px;
+	padding-right:15px;
+}
+
+.CCPaddress .discussed, .CCPaddress .val  {
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 400;
+	line-height: 20px;
+	word-wrap: break-word;
+	padding-top: 15px;
+}
+
+.CCMobileCoverage h1 {
+	align-self: stretch;
+	justify-content: center;
+	display: flex;
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 20px;
+	font-family: Arial;
+	font-weight: 400;
+	line-height: 28px;
+	word-wrap: break-word;
+	padding-top: 15px;
+}
+
+.Coverage_MAP a{
+	color: var(--btn-secondary-color-content-enabled, white);
+	background: var(--btn-secondary-color-container-enabled, #002244);
+	border: none;
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 400;
+	line-height: 20px;
+	word-wrap: break-word;
+	text-decoration: none;
+}
+
+.Coverage_MAP {
+	padding-left: 12px;
+	padding-right: 12px;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	background: var(--btn-secondary-color-container-enabled, #002244);
+	border-radius: 4px;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	display: inline-flex;
+}
+
+.CCPaddress .seachAddress {
+        padding-left:20px;
+        border: 1px solid #4a4a5a;
+        border-radius: 5px;
+        padding: 5px 5px;
+        font-size: 16px;
+        color: #333;
+        background-color: #ffffff;       
+    }
+
+.CCPaddress .seachAddress img {
+        width:25px;
+        vertical-align: middle;
+    }
+.CCPaddress .seachAddress input {
+        border:none;
+		width:180px;
+    }
+.CCPaddress .seachAddress input::placeholder{
+	color:black;
+	font-size:16px;	
+}
+
+
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Save"], 
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Discard"],
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Save"], 
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Discard"]
+{
+    padding: 0.75rem;
+    display: block;
+    text-decoration: none;
+    background-color: white;
+    text-align: center;
+    border: 1px solid #808080ff;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    width: 100px;
+    color:black !important;
+}
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Save"]:hover,
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Discard"]:hover,
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Save"]:hover,
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Discard"]:hover 
+{
+    background: red;
+    color: white !important;
+}
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Save"],
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Save"]
+{
+	margin-left:10px;
+}
+.vha-sfjDiscardbtns
+{
+	display:flex;
+	margin-left:860px;
+	Height:40px;
+	margin-top:175px;
+}
+.vha-sfj-Editbtns button[data-display="Edit"] {    
+	background: var(--btn-secondary-color-container-enabled, #002244) !important;
+	width: 52px !important;
+    height: 36px;
+    font-size: 16px !important;
+    padding-top: 8px !important;
+    padding-left: 12px !important;
+    padding-bottom: 8px !important;
+    padding-right: 12px !important;
+}
+.vha-sfjDiscardbtns button[aria-label="Customer Type Form Applet:Save"],
+.vha-sfjDiscardbtns button[aria-label="Credit Check Form Applet:Save"]
+{
+	background: var(--btn-secondary-color-container-enabled, Red);
+	color: white !important;
+}
+.vha-ssj-ba-status-val input{
+	width:60px !important;
+	max-width:60px !important
+}
+.vha-ssj-ba-status-val{
+	width:200px !important;
+}
+.vha-ssj-ba-status-val span{
+	width:20px !important;
+	margin-left:-5px;
+}
+.vha-ssj-ba-status{
+	display:flex;
+}
+
+.vha-ssj-crchk-res-btn-grp{
+	margin-left:-7px;
+}
+
+.ccssjGreen, .ccssjOrange, .ccssjRed{
+padding-left: 4px; 
+padding-right: 4px; 
+padding-top: 2px; 
+padding-bottom: 2px; 
+background: var(--colour-background, #F0F2F5); 
+border-radius: 4px; 
+justify-content: flex-start; 
+align-items: center; 
+gap: 4px; 
+display: inline-flex;
+margin-right: 10px; 
+margin-bottom: 15px;
+}
+
+.ccssjGreen span, .ccssjOrange span, .ccssjRed span
+{color: var(--colour-content, #002244);
+font-size: 16px;
+font-family: Arial;font-weight: 400;
+line-height: 16px;
+word-wrap: break-word;
+}
+
+.ccssjGreen:before{
+    content: url(../../images/custom/menu-icons/active_icon.svg);
+    vertical-align: middle;
+}
+
+.ccssjOrange:before{
+    content: url(../../images/custom/menu-icons/warningIcon.svg);
+    vertical-align: middle;
+}
+
+.ccssjRed:before{
+    content: url(../../images/custom/menu-icons/exclamationCircleIcon.svg);
+    vertical-align: middle;
+}
+
+/*Kovid: Updated styling as per figma*/
+.SFJHeading, .ColumnForm h4 {
+	/*font-style:normal;
+	font-size:24px;
+	font-weight:400;
+	color:#002244;*/
+	color: var(--colour-content, #002244);
+	font-size: 24px;
+	font-family: Arial;
+	font-weight: 400;
+	line-height: 32px;
+	word-wrap: break-word;
+}
+
+:is(.FormItemVertical, .ColumnForm):not(
+  .vha-ssj-crck-add-dur-yr,
+  .vha-ssj-crck-add-dur-mon,
+  .ssj-emp-dur-mon,
+  .ssj-emp-dur-yr,
+  .siebui-ctrl-btn
+){
+	color: var(--color-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 400;
+	line-height: 20px;
+	word-wrap: break-word;
+	/*margin-bottom: 5px;*/
+	}
+
+.vha-ssj-crck-add-dur-yr,.vha-ssj-crck-add-dur-mon,.ssj-emp-dur-mon,.ssj-emp-dur-yr{
+	flex: 1 1 0;
+    color: var(--colour-content-lighter, #666577);
+    font-size: 14px;
+    font-family: Arial;
+    font-weight: 400;
+    line-height: 16px;
+    word-wrap: break-word;
+}
+.FormGridExist .VHASessionInput span:has(+ input[aria-label]),
+.FormGridExist .VHASessionInput span:has(+ textarea[aria-label]) {
+	justify-content: center;
+	/* display: flex; */
+	flex-direction: column;
+	color: var(--colour-content, #002244);
+	font-size: 16px;
+	font-family: Arial;
+	font-weight: 700;
+	line-height: 20px;
+	word-wrap: break-word;
+}
+.vha-ssj-cr-chk-emp-addr-res-val input[aria-labelledby~="VFCurrentTimeatAddress_Label_9"], .ssj-res-emp-mon input[aria-labelledby~="VFTimeinCurrentEmployer_Label_9"]{
+  /*padding-top: 25px;*/ /*defect-6737-ganeshc*/
+  color: var(--color-content, #002244) !important;
+  font-size: 16px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+  opacity: unset;
+}
+/*Kovid: End update as per figma */
+
+/*Required Symbol left side of label*/
+body:has(#VFSsjProgBar) img[alt="Required Field"]:not(#discussed_coverage) {
+    float: left;
+    padding-top: 4px;
+	margin-right: 4px; /*samalaG defct- id 6757*/
+    /* position: relative; */
+}
+
+.ccnote{
+	align-self: stretch; 
+	color: var(--color-content-lighter, #666577); 
+	font-size: 14px; 
+	font-family: Arial; 
+	font-weight: 400; 
+	line-height: 16px; 
+	word-wrap: break-word;
+	padding-top:15px;
+}
+.vha-sfj-Editbtns button[data-display="Update"]
+{
+	background-color: #002244;
+    color: #ffff;
+    margin-left: 0px !important;
+}
+.vha-ssj-dis-save-btns{
+	margin-left:200px !important;
+}
+
+.vha-sfj-bottom-buttons {
+  width: 100%;
+  clear: both;
+  text-align: right;
+  padding: 16px 24px;
+  border-top: 1px solid #e0e0e0;
+  box-sizing: border-box;
+}
+.vha-ssj-EditinCart{
+	width:100px;
+	height:36px;
+	border:1px solid #666577 !important;
+	background-color:white !important;
+}
+.vha-ssj-AddNOCC{
+	width:180px;
+	height:36px;
+	border:1px solid #666577 !important;
+	background-color:white !important;	
+}
+.vha-ssj-AddNOCC span, .vha-ssj-EditinCart span{
+	color: #252434 !important;
+	font-size:16px !important;
+}
+
+.vha-sfj-bottom-buttons .siebui-icon-explicitwriterecord::before, .vha-sfj-bottom-buttons .siebui-icon-undorecord::before {
+   display:none;
+}
+.vha-sfj-bottom-buttons .siebui-icon-explicitwriterecord::after {
+    content: "Save";
+    font-size: 14px;
+    color: #fff; 
+}
+.vha-sfj-bottom-buttons .siebui-icon-undorecord::after {
+    content: "Discard"; /* Text for Save button */
+    font-size: 14px;
+    color: #727780; /* Adjust color */
+    font-weight: bold;
+}
+.vha-sfj-bottom-buttons .siebui-icon-explicitwriterecord, .vha-sfj-bottom-buttons .siebui-icon-undorecord{
+   width:80px;
+}
+.vha-sfj-bottom-buttons .siebui-icon-explicitwriterecord{
+    background-color:red !important;
+}
+.vha-sfj-bottom-buttons .siebui-icon-undorecord{
+    background-color: transparent !important;
+    border:1px solid #a3a3ad !important;
+}
+.vha-sfj-bottom-buttons .siebui-icon-undorecord {
+    margin-right: 10px !important; /* Adds space after Discard button */
+
+}
+
+.vha-sfj-Editbtns button[data-display="Edit"]::before{
+	display:none;
+}
+
+.vha-sfj-Editbtns button[data-display="Edit"]::after {
+    content: "Edit";
+    font-size: 14px;
+    color: white;
+}
+
+.vha-sfj-Editbtns button[data-display="Edit"] span{ 
+display:none
+}
+
+/*KT: Added for prepayment header applet*/
+.vha-sfj-prepay-header :not(.ex-sub-msg) span:not([id^="Ready_To_Pay_Upfront_Label_"]){
+	font-weight: 700;
+	white-space: nowrap;
+}
+.vha-sfj-prepay-header .FormItemVertical:has(> .VHASessionInput input:not([aria-labelledby^="Ready_To_Pay_Upfront_Label_"])){
+  display: flex !important;         
+  flex-direction: row !important;   
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  margin-top:8px;
+}
+
+.vha-sfj-prepay-header .FormItemVertical:has(> .VHASessionInput input[aria-labelledby^="Ready_To_Pay_Upfront_Label_"]) {
+  margin-top: 10px;
+}
+
+.vha-sfj-prepay-header .FormItemVertical > span{
+  flex: 0 0 auto;
+  display: inline-block;         
+  white-space: nowrap;               
+  line-height: 24px;  
+}
+
+/*KT: Added for ex subscription msg*/
+.vha-sfj-ex-sub-msg{
+    display: flex;
+    align-items: center;
+    background-color: #E6EFF6;
+    border: 1px solid #005EA5;
+    border-radius: 4px;
+    padding: 12px 16px 12px 16px;
+    gap: 5px;
+    flex-wrap: wrap;
+	font-size: medium;
+}
+.vha-ssj-PropositionListApplet .siebui-row-counter{
+	display:none !important;
+}
+.vha-ssj-PropositionListApplet .ui-jqgrid-pager{
+	display:none !important;
+}
+.vha-ssj-PropositionListApplet .ui-jqgrid-bdiv{
+	height:auto !important;
+	padding-bottom: 30px;
+	/* background-color: red; */
+}
+.PropositionContainer .siebui-icon-pick {
+	display:none !important;
+}
+.vha-ssj-PropositionListApplet .ui-icon-triangle-1-e {
+	display:none !important;
+}
+
+/*ganeshc 22/12/25 for preposition page css*/
+
+
+.ui-jqgrid .ui-jqgrid-btable tr:nth-child(even) td {
+    background-color: transparent;
+}	
+	
+.siebui-input-popup[readonly="readonly"] {
+    color: #002244;
+    opacity: var(--btn-secondary-disabled-opacity);
+    background: transparent;	
+}
+	
+
+	
+.VHADisplaySSJ{
+	Display: flex;
+	flex-direction: row;
+}
+	
+	
+.VHAControlwidth{
+	width: 250px !important;
+	/* outline: none !important; */
+}
+	
+.vha-sfj-Propbtns {
+   
+    padding-bottom: 10px;	
+	display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #A3A3AD;
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 27px;
+}	
+
+
+.VHAPropositionMainContainer {
+border: none !important;
+}	
+
+.VHADisplaySSJ input[aria-label="Device"] {
+background: none !important;
+border: none  !important;
+}
+
+.VHAFloatLeft input[aria-label="EID"] {
+background: none !important;
+}
+
+.VHADisplaySSJ input[aria-label="IMEI Display Message"] {
+background: none !important;
+border: none  !important;
+}
+
+.VHADisplaySSJ input[aria-label="Monthly Device Care"] {
+    border: none !important;   
+}
+
+.VHADisplaySSJ input[aria-label="Payment Term"] {
+    border: none !important;   
+}
+
+.VHADisplaySSJ input[aria-label="RRP"] {
+background: none !important;
+border: none  !important;
+}
+
+.VHAFloatLeft button#ValidateBtn {
+	background: var(--btn-secondary-color-container-enabled, #002244) !important;
+    width: 100px !important;
+    color: white;height: 37px;
+}
+
+.VHAFloatLeft input[aria-label="Physical"] {
+    margin-right:15px;
+	margin-bottom: 15px;
+}
+
+.VHAFloatLeft input[aria-label="eSIM"] {
+    margin-right:15px;
+	margin-bottom: 15px;
+}
+
+.VHAFloatLeft input[aria-label="New MSISDN"] {
+    margin-right:15px;
+	margin-bottom: 15px;
+}
+
+.VHAFloatLeft input[aria-label="Port In"] {
+    margin-right:15px;
+	margin-bottom: 15px;
+}
+
+.VHAPropositionMainContainer button[data-display="Edit in Cart"] {
+    background-color: transparent !important;
+	color:black;
+}
+
+.vha-sfj-Propbtns button[data-display="Device & SIM"] {
+    background-color: transparent !important;
+	color:black;
+	border:none;
+	font-size: 16px;
+	background: url("../../images/custom/device.jpg") no-repeat 10px center;
+    background-size: 22px 22px;      /* icon size */
+    padding-left: 36px;
+
+}
+
+.vha-sfj-Propbtns button[data-display="Accessories & Wearables"] {
+    background-color: transparent !important;
+	color:black;
+	border:none;
+	font-size: 16px;
+	background: url("../../images/custom/wearables.jpg") no-repeat 10px center;
+    background-size: 22px 22px;      /* icon size */
+    padding-left: 36px;
+}
+
+.VHADisplaySSJ
+{
+    color : #002244;
+	font-weight:700 !important;
+	font-size:16px !important;
+}
+
+/*ganeshc 22/12/25 for preposition page css ends here*/	
+
+.vha-ssj-primary-address {
+  display: flex;
+  flex-direction: row;
+	margin-top: 8px;
+	margin-left: -180px
+}
+
+.vha-ssj-primary-address span {
+  order: 2; 
+  margin-left:x;
+  white-space: nowrap;
+}
+.vha-ssj-primary-address .VHASessionInput {
+	order: 1; 
+	float: none !important;
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	margin-right: -350px;	
+}
+/*KT: Added for Prepayments Sharing Starts*/
+.vha-prepay-setupchkbox input[type="checkbox"] {
+    height: 14px !important;
+    width: 18px !important;
+    margin-right: 5px;
+}
+
+.vha-prepay-selectgrp{
+	margin-top:31px;
+}
+
+
+.FormItemVertical.vha-prepay-selectgrp {
+  display: flex !important;         
+  flex-direction: row !important;   
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;                
+}
+
+.FormItemVertical.vha-prepay-selectgrp > span {
+  flex: 0 0 auto;
+  display: inline-block;         
+  white-space: nowrap;               
+  line-height: 24px;                 
+}
+/*KT: Added for Prepayments Sharing Ends*/
+
+/*ganeshc 24/12/25 for make prepayment page css */
+
+.VHASessionQuotenumber{
+font-family: Arial;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    vertical-align: middle;
+	color: var(--colour-content, #002244);
+}				  
+
+
+.VHAprepayclass {
+    justify-content: center;
+    display: flex;
+    /* flex-direction: column; */
+ }
+	
+.siebui-applet-header:has(> button[aria-label*="Payments List Applet:"]) > .siebui-applet-title {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.VHAprepayclass input[type="text"] {
+	width: 100% !important;
+}
+
+.VHAprepayclass span:has(+ input[aria-label]), .VHAprepayclass span:has(+ textarea[aria-label]) {
+    width: 70%;
+}
+
+.VHASSJLablegap {
+    gap: 6px !important;
+}
+
+.PrepaymentSummaryBaseContainer {
+    border: none !important;
+    padding: none !important; 
+    margin: none !important;
+}
+
+#quotenumber {
+	padding-left:10px;
+}
+.vha-ssj-bill-set-acc-type{
+	width:415.33px !important;
+	height:164px !important;
+}
+ 
+ 
+.vha-ssj-bill-set-pay-term, .vha-ssj-bill-set-acc-type {
+    display: flex;
+    flex-direction: row !important;
+    width: 60%;
+ 
+}
+ 
+.vha-sfj-bottom-buttons .siebui-icon-explicitwriterecord {
+    background-color: red !important;
+    padding: 8px 12px 8px 12px;
+}
+ 
+.vha-sfj-bottom-buttons .siebui-icon-undorecord {
+    margin-right: 10px !important;	
+	padding: 8px 12px 8px 12px !important;
+	height: 36px !important;
+}
+ 
+.vha-ssj-bill-set-pay-term-val .siebui-icon-dropdown::before {
+	content: none !important;
+}
+ 
+.vha-ssj-bill-set-acc-type .siebui-icon-dropdown::before {
+	content: none !important;
+}
+ 
+.vha-ssj-bill-set-pay-term-val input[type="text"], .vha-ssj-bill-set-acc-type input[type="text"]   {
+	border: none !important;
+	width:auto !important;
+	height:20px !important;
+	opacity: unset !important;
+    padding-left: 10px !important;
+	gap: 8px !important	;
+}
+ 
+ 
+.vha-ssj-bill-set-pay-term-val, .vha-ssj-bill-set-acc-type-val  {
+	width: 83px !important;
+}
+ 
+.vha-ssj-bill-setup-pay-dtls, .vha-ssj-bill-set-acc-type {
+	width:415.33px !important;
+	height:164px !important;
+}
+ 
+.vha-ssj-bill-set-pay-term span, .vha-ssj-bill-set-acc-type span {
+    font-weight: bold !important;
+    font-size: 16px !important;
+    width: 126px;
+
+ 
+}
+ 
+/* span[aria-label="Press F2 for Selection Field"]::before {
+    position: relative;
+    content: url(../../images/custom/search.jpg);
+    transform: translate(-40%, 0%) scale(0.90);
+    transform-origin: center center;
+    padding-top: 2.6px;
+} */
+	
+/*Prop-page defects*/
+
+.PropositionContainerEditApplet .SFJHeading {
+    font-size:20px
+}
+
+.PropositionContainerEditApplet .ColumnForm h4 {
+	font-size:18px;
+}
+
+.PropositionContainerRCApplet .SFJHeading {
+    font-size:20px
+}
+
+
+/*ganeshc 24/12/25 for make prepayment page css ends here*/
+
+.mceGridLabel:has(>span[id^="SSJScanMessage_Label"]){
+	text-align:left;
+}
+/* Samala 28/12/2025 changes for customer details first page Defect id - 6757 */
+
+.VHACustomSSJ{
+	display:flex !important;
+	flex-direction: row;
+	
+}
+
+.VHACustomSSJ input[type="text"]{
+	border: none !important;
+	padding-top: 0px;
+	padding-left: 25px;
+}
+
+.VHAPersonSSJ {
+	width: 70%;
+	outline: none !important;
+	box-shadow: none;
+	font-weight: 300;
+}
+.VHACustomSSJ span[id^="VF_Customer_Type_Label_"] img[src*="icon_req.gif"] {
+	display: none !important; 
+}
+.VHACustomSSJ span[id^="VF_Contact_Role_Label_1"] {
+	width: 115px !important; 
+}
+.VHAPersonSSJ span[id^="s_1_1_56_0_icon"],span[id^="s_1_1_55_0_icon"],span[id^="s_5_1_41_0_icon"]{ 
+    display: none !important; 
+ }
+.VHAPersonSSJ input[type="text"]:focus {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+.VHAPersonSSJ input[type="text"]{
+	opacity:unset !important; 
+	}
+.VHACustomSSJ{
+	font-weight:bold !important;
+	width:auto !important;
+}
+.VHASSJCAPIN::before {
+  content : "e.g 1235"; /* your placeholder text */
+  position: absolute;
+  padding-left: 11px;
+  padding-top:32px;
+  transform: translateY(-50%);
+  color: #999;
+}
+	
+
+.VHASSJCAPIN:has(input:focus)::before {
+  content: none;          /* or use: opacity: 0; pointer-events: none; */
+}
+
+
+.VHAastric span[id^="WSDL_Address_Label_1"] img[src*="images/icon_req.gif"],
+            span[id^="WSDL_Address_Label_5"] img[src*="images/icon_req.gif"]{
+	display: none !important;
+ }
+.VHAFloatLeft button[aria-label="Customer Type Form Applet:Change address" ]{
+	background: transparent;
+    color: black;
+    border-color: black;
+	}
+.VHACAPIN::before {
+  content : "e.g 1235"; /* your placeholder text */
+  position: absolute;
+  padding-left: 11px;
+  padding-top:32px;
+  transform: translateY(-50%);
+  color: #999;
+}
+	
+
+.VHACAPIN:has(input:focus)::before {
+  content: none;          /* or use: opacity: 0; pointer-events: none; */
+}
+
+
+
+/* Defect-6729  Samala*/
+.VHAJalign input {
+
+    padding-top: 2px;
+
+	padding-left: 2px;
+
+	padding-right: 2px;
+
+	padding-bottom: 2px;
+
+	width:20px !important;
+
+	height: 20px !important;
+
+	margin-right:10px !important;
+
+}
+ 
+.VHAJalign {
+	margin-top: 10px;
+	display: flex;
+	 margin-bottom: 6px;
+}
+.VHAcontact {
+	    margin-bottom: 6px;
+}
+
+.VHAname {
+	
+	display:grid !important;
+	gap:16px !important;
+}
+/* Defect-6729  Samala*/
+ 
+/* Defect-6757  Samala*/
+.VHAcontrole{
+	font-weight:bold !important;
+	    display: flex !important;
+       flex-direction: row;
+	   padding-top: 22px;
+ 
+} 
+.VHAcontrole input[type="text"]{
+	border: none !important;
+	padding-top: 0px;
+	padding-left: 25px;
+}
+.VHAdecision{
+	    width: 70%;
+	border: none !important;
+	    outline: none !important;
+    box-shadow: none
+}
+.VHAdecision input[type="text"]{
+	opacity:unset !important; 
+	}
+.VHAMaker {
+	gap: 10px;
+}
+.VHAyesno span[id^="s_5_1_23_0_Yes"] {
+	
+    padding-bottom: 8px;
+	
+}
+ 
+.VHAsub input[type="text"]:enabled {
+    background-color: #fff;
+     cursor: text; 
+  border-color: #002244 !important;
+}
+
+/* Defect-6757  Samala*/
+
+/* Defect-6814  Samala*/
+.VHAdetails {
+	 
+	 margin-top: -3px;
+    display: grid !important;
+	
+ }
+.VHAdetails span[id^="CurrentAddress_Label"]{
+	 font-weight: 400 !important;
+ }
+ /* Defect-6814 Samala*/
+
+
+/* Samala 31/12/2025 changes for customer details first page Defect id - 6757  Css ends here */
+
+
+
+/* Defect-6729 Chandrika*/
+
+/*.vha-ign-info {
+	color:#002244 !important;
+}*/
+
+/*button shades changes chandrika 6809*/
+ 
+.VHASessionInput button[disabled],.VHASessionInput button:disabled{   
+	opacity:0.45;
+	cursor: not-allowed;
+	pointer-events:none;
+}
+ 
+/* Dealer-d and Code to c  chandrika defect-6809*/
+ 
+.VHASessionInput button[data-display="Set dealer code"] 
+{
+    background-color: #002244;
+    color: #ffff;
+    margin-left: 0px !important;
+}
+ /* Dealer-d and Code to c  chandrika defect-6809*/
+   
+ /* defect-6780 Chandrika*/
+ 
+div[aria-label="Items in cart in Credit Check"] .siebui-row-counter {
+	display :none !important;
+}
+ 
+/* defect-6780 Chandrika*/
+
+
+.VHAPlaceholder::before {
+	
+  content: "Select"; /* your placeholder text */
+  position: absolute;
+  padding-left: 11px;
+  padding-top:32px;
+  transform: translateY(-50%);
+  color: #999;
+
+}
+
+/* Defect-6729 Chandrika*/
+
+/*Monisha-30Dec2025-Start*/
+.NoRecord{
+color: #002244;
+}
+
+#ID_Scanning_Label_4{
+color: #002244;
+font: 24px Arial;
+margin: 0px 16px 0px 0px;
+font-weight: 400 !important;
+}
+
+#SSJScanMessage_Label_4 {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    width: 1278px;
+    height: 40px;
+    line-height: 20px;
+}	
+
+.Passportlabel{
+	font-size: small;
+    color: #666577 ;
+    margin-top: -10px;
+}
+.AustralianPassport{
+	margin-top: 7px;
+	font-size: 18px !important;
+	line-height: 24px !important;
+
+}
+.DriverLiclabel{
+    font-size: small;
+    color: #666577;
+    margin-top: -7px;
+}
+
+.IDPassportContainer .VHASessionInput input[type="text"],.IDDriverLicContainer.VHASessionInput input[type="text"],.IDMedCareContainer .VHASessionInput input[type="text"] {
+	margin-bottom: 5px !important;
+	padding: 8px 12px !important;
+}
+ 
+.PrimaryIDHeading{
+	color: var(--colour-content, #002244);
+    font-size: 20px !important;
+    font-family: Arial;
+    font-weight: 400;
+    line-height: 28px !important;
+    word-wrap: break-word;
+}
+.PrimartIdCaptureHeading{
+	color: var(--colour-content, #002244);
+    font-size: 20px !important;
+    font-family: Arial;
+    font-weight: 400;
+    line-height: 24px !important;
+    word-wrap: break-word;
+}
+
+.break{	
+	    display: block;
+}	
+.GreenCardColor{
+	font-weight: 600;
+    margin-top: 5px;
+	font-size: 14px
+}
+.GreenCardColorVal{
+	margin-left: 15px;
+    font-weight: 400;
+}
+
+/*Monisha-30Dec2025-End*/
+
+.BillingAccountContainer .ColumnFormExist {
+	gap: 16px;
+}
+
+.ChevronInactive::before {
+    content: url("../../images/custom/vha-ign-expaneded_20_20.svg");
+    font-size: 25px;
+    color: rgba(94, 39, 80, 1);
+}
+
+.ChevronActive::before {
+    content: url("../../images/custom/vha-ign-colapsed_20_20.svg");
+    font-size: 25px;
+    color: rgba(94, 39, 80, 1);
+}	
+	
+	
+.VHATopsessionchild .FieldContainer {
+	font: 16px Arial;
+    line-height: 20px;
+    font-weight: bold;
+    color: #002244 !important;
+	
+}
+
+.FieldContainer .VHABoldcontrols {
+	font: 16px Arial;
+    line-height: 20px;
+    font-weight: 700;
+    color: #002244 !important;
+	
+}
+
+.VHASessionAppletBold input[type="text"] {
+    font-weight: 400 !important;
+    font: 16px Arial;
+    width: 150px !important;
+    height: 20px !important;
+    color: #002244 !important;
+}	
+.vha-ssj-keyframes
+{
+	display: none;
+}
+#ssjLoaderOverlay
+{
+	position: fixed;
+	top: 0; 
+	left: 0;
+    width: 100%; 
+	height: 100%; 
+	background: rgba(255,255,255,0.7);
+    z-index: 99999;
+	visibility: hidden;
+	display: flex;
+	align-items: center;
+    justify-content: center;
+}
+.spinner
+{
+	border: 8px solid #f3f3f3;
+	border-top: 8px solid #0078d4;
+	border-radius: 50%;
+	width: 60px;
+	height: 60px;
+	animation: spin 1s linear infinite;
+}
+.ssj-btn-groups button[aria-label="Back to cart"] {
+    background-color: transparent !important;
+	color:#252434;
+	border: 1px solid #666577;
+	border-radius : 6px;
+	height:36px;
+	width: 109px;
+}
+.ssj-btn-groups button[aria-label="Back to cart"] span{
+    background-color: transparent !important;
+	color:#252434;
+}
+.ssj-btn-groups button[aria-label="Pause order"] {
+    background-color: transparent !important;
+	color:#252434;
+	border: 1px solid #666577;
+	border-radius : 6px;
+	height:36px;
+	width: 109px;
+}
+.ssj-btn-groups button[aria-label="Pause order"] span{
+    background-color: transparent !important;
+	color:#252434;
+}
+#VFSsjNavigation 
+{
+height:100px !important;
+}
+
+#mainOrderReviewContainer {
+  width: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+}
+
+#orderReviewContainer {
+  width: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+}
+
+#mainOrderReviewContainer #orderHeader {
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+  color: var(--color-content, #002244);
+  font-size: 24px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 32px;
+  word-wrap: break-word;
+}
+
+#mainOrderReviewContainer .infoContainer,
+#mainOrderReviewContainer .warningContainer,
+#mainOrderReviewContainer .errorContainer {
+  align-self: stretch;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-radius: 4px;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: none;
+}
+
+#mainOrderReviewContainer .infoContainer {
+  border-radius: var(--border-radius-xxsmall, 4px);
+  border: var(--border-width-default, 1px) solid var(--colour-inform, #005ea5);
+  background: var(--colour-inform-lightest, #e6eff6);
+}
+#mainOrderReviewContainer .errorcontainer {
+  border-radius: var(--border-radius-xxsmall, 4px);
+  border: var(--border-width-default, 1px) solid var(--color-error, #ce0000);
+  background: var(--color-error-lightest, #fee7e6);
+}
+#mainOrderReviewContainer .warningcontainer {
+  border-radius: var(--border-radius-xxsmall, 4px);
+  border: var(--border-width-default, 1px) solid var(--color-warning, #f26522);
+  background: var(--color-warning-lightest, #fef7e0);
+}
+
+#mainOrderReviewContainer .infoContainer .infoIcon,
+#mainOrderReviewContainer .warningContainer .warningIcon,
+#mainOrderReviewContainer .errorContainer .errorIcon {
+  width: 20px;
+  height: 20px;
+  position: relative;
+}
+
+#mainOrderReviewContainer .infoContainer .infoContent,
+#mainOrderReviewContainer .warningContainer .warningContent,
+#mainOrderReviewContainer .errorContainer .errorContent {
+  flex: 1 1 0;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+  color: var(--colour-content, #002244);
+  font-size: 16px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+
+#mainOrderReviewContainer #buttonContainer {
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 8px;
+  display: inline-flex;
+}
+
+#mainOrderReviewContainer #buttonContainer button {
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: var(--btn-secondary-color-container-enabled, #002244);
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+  color: var(--btn-secondary-color-content-enabled, white);
+  font-size: 16px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+
+#mainOrderReviewContainer #orderContent {
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+}
+
+#mainOrderReviewContainer #section {
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  width: 33%;
+}
+
+#mainOrderReviewContainer #section .header {
+  color: var(--colour-content, #002244);
+  font-size: 20px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 28px;
+  word-wrap: break-word;
+  padding-bottom: 10px;
+}
+
+#mainOrderReviewContainer #section .details {
+  display: flex;
+
+  flex-wrap: wrap; /* allows rows to go side-by-side */
+  row-gap: 8px;
+
+  flex-direction: column;
+}
+
+#mainOrderReviewContainer #section .details .order-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--gap-medium, 16px);
+}
+
+#mainOrderReviewContainer #section .details .order-row .order-label {
+  width: 200px;
+  color: #002244;
+  font-size: 16px;
+  font-family: Arial;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+#mainOrderReviewContainer #section .details .order-row .order-value {
+  color: #002244;
+  font-size: 16px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+#orderReviewContainer #productdetails,
+#orderReviewContainer #AddOnSelected,
+#orderReviewContainer #OfferSelected,
+#orderReviewContainer #charges,
+#orderReviewContainer #prepayments,
+#orderReviewContainer #shippingDetails {
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+}
+
+#orderReviewContainer #productdetails h1,
+#orderReviewContainer #AddOnSelected h1,
+#orderReviewContainer #OfferSelected h1,
+#orderReviewContainer #charges h1,
+#orderReviewContainer #prepayments h1,
+#orderReviewContainer #shippingDetails h1 {
+  color: var(--colour-content, #002244);
+  font-size: 20px;
+  font-family: Arial;
+  font-weight: 400;
+  line-height: 28px;
+  word-wrap: break-word;
+  height: 15px;
+}
+
+#orderReviewContainer table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0.5px solid #a3a3ad;
+  table-layout: fixed;
+  font-size: 14px;
+  line-height: 16px;
+}
+
+#orderReviewContainer table thead tr {
+  background: #f4f4f4;
+}
+
+#orderReviewContainer table thead tr th {
+  padding: 8px;
+  border: 0.5px solid #a3a3ad;
+  text-align: left;
+  font-weight: 700;
+}
+
+#orderReviewContainer table thead tr th {
+  padding: 8px;
+  border: 0.5px solid #a3a3ad;
+  text-align: left;
+  color: var(--color-content, #024);
+  font-family: Arial;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+#orderReviewContainer table tbody tr td {
+  padding: 8px;
+  border: 0.5px solid #a3a3ad;
+  color: var(--color-content, #024);
+  font-family: Arial;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+#orderReviewContainer::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #b5b5c0;
+}
+
+
+/*ganeshc 040126 - Billing page defects*/
+
+
+.VHABillalert span[aria-label="Press F2 for Selection Field"]::before {
+    position: relative;
+    content: url(../../images/custom/search.jpg);
+    transform: translate(-40%, 0%) scale(0.90);
+    transform-origin: center center;
+    padding-top: 2.50px;
+	height:44.87px
+}
+
+
+.VHABillalert input {
+	height:36px !important;
+}
+
+
+.vha-ssj-bill-dyls-rsn-nt textarea {
+    background: transparent !important;
+    resize: none !important;
+    height: 112px !important;
+    width: 400px !important;
+    font-size: 14px !important;
+    overflow-y: hidden !important;
+}
+
+.VHABillsetup span {
+    display: inline-flex;
+}
+
+.VHABillalert {
+	padding-bottom: 25px;
+}
+
+.FormItemVerticalExist textarea[readonly][aria-label="Reason note"] {
+	border: none !important;
+	background: transparent !important;
+	resize: none !important;
+	height: 30px !important;
+	line-height: 15px;
+	padding-bottom: 10px!important;
+	font-size: 14px !important;
+	overflow-y: hidden !important;
+	margin-bottom: -17px
+}
+
+.bank-applet-container, .update-bank-container {
+		background: transparent !important;
+}
+
+
+
+
+.VHASearch span[aria-label="Press F2 for Selection Field"]::before {
+    position: relative;
+    content: url(../../images/custom/search.jpg);
+    transform: translate(-40%, 0%) scale(0.90);
+    transform-origin: center center;
+    padding-top: 2.50px;
+	height:44.87px;
+	padding-left: 15px;
+}
+
+.VHABotmpad {
+    padding-bottom: 20px;
+}	
+
+.vha-ssj-bill-setup-an-icon button {
+   transform: scaleX(-1);
+}   
+
+.VHASearch input[type="text"]{
+	height:35px !important;
+}
+
+.VHABotmpad input[type="text"]{
+	width:415.33px !important;
+}
+
+.VHABilledit {
+    float: right !important;
+    margin-top: -45px;
+    margin-right: 80px;
+}
+
+.VHABilledit1 {
+    float: right !important;
+    margin-top: -2px;
+    margin-right: 80px;
+}
+/*ganeshc 040126 - Billing page defects END */
+
+/* defect-6780*/
+.FormItemVerticalExist .VHASessionInput:has(> input[aria-label="Campaign code"]) > span::after {
+  content: " -";
+  margin-left: 20px; 
+}
+
+
+.FormItemVerticalExist .VHASessionInput span[id^="VFIntendedUsage_Label"]{
+    display: inline-block !important;
+    vertical-align: middle;
+    margin-right: -65px !important; 
+}
+
+
+
+ 
+span[id^="DB_Identifier_Label"],
+span[id^="VF_NCC_Customer_Flag_Label"] {
+  display: inline-block;
+  margin-left: 5px !important;
+  margin-top: -9px !important;
+}
+
+
+/* defect-6780*/
+
+.vha-ssj-or-sms-info-txt{
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 12px 16px;
+	gap: 16px;
+	width: 1278px;
+	height: 44px;
+	background: #E6EFF6;
+	border: 1px solid #005EA5;
+	border-radius: 4px;
+	flex: none;
+	order: 3;
+	flex-grow: 0;
+	margin-top:15px;
+}
+
+#VHAOverrideMSISDN_Label_8{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: center;
+	align-content: flex-start;
+	padding: 8px 8px 8px 0px;
+	gap: 4px;
+	width: 156px;
+	height: 36px;
+	flex: none;
+	order: 0;
+	flex-grow: 0;
+}
+
+#VHA_Opt_In_SMS_Label_Label_8,#VHA_Opt_In_SMS_Label_8{
+	width: 478px;
+	height: 20px;
+	font-family: 'Arial';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 20px;
+	color: #002244;
+	flex: none;
+	order: 6;
+	flex-grow: 0;
+}
+
+#VHAOverrideSMS_Label_8{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: center;
+	align-content: flex-start;
+	padding: 0px 8px 8px 0px;
+	gap: 4px;
+	width: 109px;
+	height: 36px;
+	flex: none;
+	order: 0;
+	flex-grow: 0;
+	}
+
+.vha-ssj-osms{
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 0px;
+	gap: 47px;
+	width: 480px;
+	height: 36px;
+	flex: none;
+	order: 1;
+	flex-grow: 0;
+}
+
+.vha-ssj-sms-msisdn{
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 0px;
+	width: 480px;
+	height: 36px;
+	flex: none;
+	order: 2;
+	flex-grow: 0;
+}
+
+.vha-ssj-pick-msisdn{
+	display:flex;
+	flex-direction:row;
+}
+
+.vha-ssj-or-OST{
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 0px;
+	gap: 16px;
+	width: 1278px;
+	height: 20px;
+	flex: none;
+	order: 8;
+	align-self: stretch;
+	flex-grow: 0;
+}
+
+#Order_Sub_Type_Label_8{
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 0px;
+	gap: 8px;
+	width: 119px;
+	height: 20px;
+	flex: none;
+	order: 0;
+	flex-grow: 0;
+	font-weight:bold;
+}
+
+.vha-ssj-Opt-SMS{
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: flex-start;
+}
+ 
+.vha-ssj-osms div input,.vha-ssj-Opt-SMS div input{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	padding: 4px 0px 0px;
+	width: 28px !important;
+	height: 32px;
+	flex: none;
+	order: 1;
+	flex-grow: 0;
+}
+
+.vha-ssj-sms-msisdn div input{
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	padding: 8px 12px;
+	gap: 8px;
+	width: 195px !important;
+	height: 36px;
+	background: #F0F2F5;
+	border: 1px solid #E0E0E4;
+	border-radius: 4px;
+	flex: none;
+	order: 0;
+	flex-grow: 1;
+}
+
+.CCPaddress .discussed {
+  display: flex;
+  align-items: center;             
+  gap: 12px;                        
+}
+
+.CCPaddress .discussed img[alt="Required Field"] {
+  width: 10px;
+  height: 10px;                     
+  margin-bottom: 7px;
+    margin-right:4px; 
+  transform: translateY(-1px);      
+}
+ 
+ 
+ /*CC page defetcs - ganesh c*/
+ 
+ 
+.vha-ssj-cr-chk-per-res-op-y{
+	 margin-bottom: -15px
+ }
+ 
+
+.vha-ssj-cr-chk-per-res-op-y span,.vha-ssj-cr-chk-per-res-op-n span{
+    padding-left: 15px;
+}
+ 
+  /*CC page defetcs  end - ganesh c*/
+
+.inline-alert-success{
+	box-sizing: border-box;
+	/* Auto layout */
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	padding: 12px 16px;
+	gap: 16px;
+	height: 44px;
+	background: #FEF7E0;
+	border: 1px solid #F26522;
+	border-radius: 4px;
+	/* Inside auto layout */
+	flex: none;
+	order: 1;
+	align-self: stretch;
+	flex-grow: 0;
+}
+
+.FormItemVertical .VHASessionInput p{
+	display: block;            /* or inline-block */
+  white-space: normal;       /* allow wrapping */
+  overflow-wrap: anywhere;   /* break long words anywhere if needed */
+  word-break: break-word;	 
+}
+ 
+ 
+/*check store stock*/
+.vha-ssjful-check-str-popup-overlay {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.vha-ssjful-pop-header {
+	margin-bottom: 20px;
+	
+display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.vha-ssjful-check-str-popup-body{
+	margin-top:20px;
+}
+
+.vha-ssjful-check-str-popup-content {
+   width: 1100px;
+   flex-direction: column;
+   background-color: #fff;
+   margin: 2% auto;
+   padding:20px;
+   position: relative;
+   border-radius:  4px;
+   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25), 0 9px 28px 8px rgba(0, 0, 0, 0.05), 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 3px 6px -4px rgba(0, 0, 0, 0.12);
+}
+
+.vha-ssjful-check-str-popup-title {
+    color:  #024;
+    font-family: Arial;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+.vha-ssjful-check-str-popup-device {
+    color: #024;
+	font-family: Arial;
+	font-size: 20px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 28px;
+}
+
+.vha-ssjful-check-str-popup-label {
+     color:  #024;
+     font-family: Arial;
+     font-size: 16px;
+     font-style: normal;
+     font-weight: 400;
+     line-height: 20px;
+}
+
+.vha-ssjful-check-str-popup-input {
+     width: 309px;
+    margin: 0 24px;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+	color:  #024 !important;
+	font-family: Arial;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.vha-ssjful-check-str-popup-input::placeholder{
+	color:  #A3A3AD;
+}
+
+.vha-ssjful-check-str-popup-checkbox {
+    display: flex;
+    gap: 10px;
+	color: var(--color-content, #024);
+	font-family: Arial;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 20px; 
+}
+
+.vha-ssjful-check-str-popup-table {
+    width: 100%;
+    margin: 20px 0px;
+    border-collapse: collapse;
+    display: none;
+}
+.vha-ssjful-check-str-popup-table thead {
+border: 0.5px solid #A3A3AD;
+background:  #F4F4F4;
+}
+
+.vha-ssjful-check-str-popup-table th{
+	font-weight: 700;
+}
+.vha-ssjful-check-str-popup-table td{
+	font-weight: 400;
+}
+.vha-ssjful-check-str-popup-table th,
+.vha-ssjful-check-str-popup-table td {
+    border: 1px solid #ccc;
+	gap: var(--spacing-200, 8px);
+    padding: 8px;
+    text-align: left;
+	color: var(--color-content, #024);
+	font-family: Arial;ss
+font-size: 14px;
+font-style: normal;
+line-height: 16px; 
+}
+
+.vha-ssjful-check-str-popup-hours {
+    max-width: 180px;
+    white-space: nowrap;
+    overflow-x: auto;
+    text-overflow: ellipsis;
+    outline: none;
+    cursor: pointer;
+}
+.vha-ssjful-check-str-popup-hours::-webkit-scrollbar {
+    display: none;
+}
+
+.vha-ssjful-check-str-popup-hours {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.vha-ssjful-check-str-popup-pagination {
+    margin: 15px 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 14px;
+    gap: 15px;
+}
+
+.vha-ssjful-check-str-popup-pagination-info {
+    white-space: nowrap;
+}
+
+.vha-ssjful-check-str-popup-pagination-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.vha-ssjful-check-str-popup-pagination-controls button {
+    background-color: #eee;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.vha-ssjful-check-str-popup-pagination-controls button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.vha-ssjful-check-str-popup-close-btn, .vha-ssjful-check-str-popup-confirm-btn{
+    color: white;
+    border: none;
+    padding:8px 12px; 
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.vha-ssjful-check-str-popup-confirm-btn[disabled],
+.vha-ssjful-check-str-popup-confirm-btn:disabled {
+  opacity: 0.38;              
+  cursor: not-allowed;        
+  pointer-events: none;       
+}
+
+.vha-ssjful-check-str-popup-close-btn{
+	 background-color: #024;
+}
+.vha-ssjful-check-str-popup-confirm-btn{
+	border-radius: var(--border-radius-xxsmall, 4px);
+	background:  #E60000;
+	float:right;
+}
+
+.vha-ssjful-check-str-popup-actions {
+  display: flex;
+  justify-content: flex-end;  
+  gap: 10px;                 
+  margin-top: 8px;
+}
+
+.vha-ssjful-check-str-popup-close-icon 
+{
+width: 32px;      
+ height: 32px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;	
+}
+
+body:has(.vha-ssjful-check-str-popup-content) .ui-autocomplete {
+  background-color: #fff;
+  color: #024;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-shadow: none;          
+}
+
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item .ui-menu-item-wrapper {
+  padding: 8px 12px;
+  background-color: #fff;
+  color: #024;
+  border: none;              
+}
+
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item .ui-menu-item-wrapper:hover,
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item .ui-menu-item-wrapper.ui-state-hover,
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item .ui-menu-item-wrapper.ui-state-focus,
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item .ui-menu-item-wrapper.ui-state-active {
+  background-color: #BBC6D5;   
+  color: #024;                 
+  border: none;
+  background-image: none;      
+}
+
+body:has(.vha-ssjful-check-str-popup-content)
+.ui-autocomplete .ui-menu-item + .ui-menu-item .ui-menu-item-wrapper {
+  border-top: 1px solid #eee;
+}
+
+body:has(.vha-ssjful-check-str-popup-content) .ui-autocomplete {
+  padding: 4px 0;
+  max-height: 260px;           
+}
+
+.vha-ssj-cc-sub-icon{
+	content: url("../../images/custom/vha-ssj-cc-sub-icon.png");
+    object-fit: contain;
+    height: 20px;
+    width: 22px;
+    border: none;
+}
+
+.VHACustomAddress .VHASessionInput input {
+    margin-left: 130px !important;
+}
+
+button[aria-label="Items in cart List Applet:Add NOCC SIMONLY"]{
+	float:right !important;
+}
+button[aria-label="Items in cart List Applet:Edit in cart"]
+{
+	float: right !important;
+}
+
+.CCPaddress .discussed {
+  display: grid !important;
+  grid-template-columns: auto 1fr;   
+}
+.CCPaddress .discussed p {
+  grid-column: 1 / -1;               
+  margin: 4px 0 0;                   
+}
